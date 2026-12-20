@@ -7,6 +7,7 @@
 [![Release](https://img.shields.io/github/v/release/gulzara3/M2M-HAR)](https://github.com/gulzara3/M2M-HAR/releases)
 [![License: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
 [![Data: CC BY 4.0](https://img.shields.io/badge/records%20%26%20results-CC%20BY%204.0-lightgrey.svg)](LICENSE-DATA.md)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25449944.svg)](https://doi.org/10.5281/zenodo.25449944)
 
 This repository holds the code, gold records, raw model outputs and every per-run result behind the paper
 (under revision at *Knowledge-Based Systems*, manuscript KNOSYS-D-26-28149). **Version 1.1.0** adds everything

@@ -3,6 +3,7 @@ message: "If you use this software, the gold records or the results, please cite
 title: "M2M-HAR: Metadata-to-Model — code, gold records and results for: What Is Harmonisation Metadata Worth? From Documentation to Model via Signal-Verified LLM Extraction for Cross-Dataset Human Activity Recognition"
 version: 1.1.0
 date-released: 2026-12-20
+doi: 10.5281/zenodo.25449944
 repository-code: "https://github.com/gulzara3/M2M-HAR"
 license: MIT
 authors:
