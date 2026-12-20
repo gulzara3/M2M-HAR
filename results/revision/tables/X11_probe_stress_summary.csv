@@ -1,0 +1,17 @@
+probe,stress,correct,abstain,false,trials
+accelerometer unit,converted to g,9,0,0,9
+accelerometer unit,converted to m/s^2,9,0,0,9
+accelerometer unit,converted to milli-g,9,0,0,9
+accelerometer unit,dynamic activities only,9,0,0,9
+accelerometer unit,gravity removed (high-pass),0,9,0,9
+accelerometer unit,native,9,0,0,9
+accelerometer unit,rest periods removed,9,0,0,9
+accelerometer unit,single activity,132,4,0,136
+accelerometer unit,wrong channel grouping,8,0,1,9
+sampling rate,10 % samples dropped,3,0,1,4
+sampling rate,5 % duplicated stamps,3,0,1,4
+sampling rate,half the sessions at half rate,2,0,2,4
+sampling rate,jitter 20 %,3,0,1,4
+sampling rate,native,3,0,1,4
+sampling rate,no timestamps in the files,0,5,0,5
+sampling rate,stamps rounded to 10 ms,3,0,1,4

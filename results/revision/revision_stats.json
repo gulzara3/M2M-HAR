@@ -1,0 +1,138 @@
+{
+ "M4_gold - M3_verified": {
+  "n": 4,
+  "mean": 0.7884019646556268,
+  "n_positive": 3,
+  "lodo_min": -0.7715189784616605,
+  "lodo_max": 2.3431922836235253,
+  "t_lo": -5.2880627928748885,
+  "t_hi": 6.864866722186142,
+  "p_signflip": 0.625,
+  "tost_p": 0.16529004944592354,
+  "noninferiority_p": 0.16529004944592354,
+  "per_dataset": {
+   "harth": -3.88,
+   "mhealth": 5.47,
+   "motionsense": 0.99,
+   "uschad": 0.57
+  }
+ },
+ "M3_verified - M2_extracted": {
+  "n": 4,
+  "mean": 7.7490695614298115,
+  "n_positive": 2,
+  "lodo_min": 1.7495629467097018,
+  "lodo_max": 11.938418175123227,
+  "t_lo": -14.072766576777065,
+  "t_hi": 29.57090569963669,
+  "p_signflip": 0.5,
+  "per_dataset": {
+   "harth": 10.85,
+   "mhealth": -4.82,
+   "motionsense": 25.75,
+   "uschad": -0.78
+  }
+ },
+ "M3_verified - M0_none": {
+  "n": 4,
+  "mean": 7.057521009195663,
+  "n_positive": 2,
+  "lodo_min": -0.031221188928303906,
+  "lodo_max": 15.310985149173078,
+  "t_lo": -26.35465005451135,
+  "t_hi": 40.469692072902674,
+  "p_signflip": 0.625,
+  "per_dataset": {
+   "harth": 28.32,
+   "mhealth": -17.7,
+   "motionsense": -2.4,
+   "uschad": 20.01
+  }
+ },
+ "M4_gold - M0_none": {
+  "n": 4,
+  "mean": 7.84592297385129,
+  "n_positive": 2,
+  "lodo_min": 2.3119710946952217,
+  "lodo_max": 14.539466170711416,
+  "t_lo": -20.12049696649661,
+  "t_hi": 35.81234291419919,
+  "p_signflip": 0.5,
+  "per_dataset": {
+   "harth": 24.45,
+   "mhealth": -12.23,
+   "motionsense": -1.41,
+   "uschad": 20.58
+  }
+ },
+ "M1_generic - M0_none": {
+  "n": 4,
+  "mean": -4.081262383820864,
+  "n_positive": 2,
+  "lodo_min": -13.341991588863761,
+  "lodo_max": 5.321570005184208,
+  "t_lo": -43.882985837103455,
+  "t_hi": 35.72046106946173,
+  "p_signflip": 0.75,
+  "per_dataset": {
+   "harth": 23.7,
+   "mhealth": -16.3,
+   "motionsense": -32.29,
+   "uschad": 8.57
+  }
+ },
+ "gold phys + generic text - M1": {
+  "mean": 13.58283162375336,
+  "n_positive": 4
+ },
+ "probe phys + generic text - M1": {
+  "mean": 11.582113544928973,
+  "n_positive": 4
+ },
+ "X14 accuracy (M4 - M3)": {
+  "n": 9,
+  "mean": -2.3204763273217592,
+  "n_positive": 2,
+  "lodo_min": -3.344971665902349,
+  "lodo_max": -0.7751275928799672,
+  "t_lo": -6.652709229151663,
+  "t_hi": 2.0117565745081443,
+  "p_signflip": 0.2578125,
+  "tost_p": 0.3634703595871873,
+  "noninferiority_p": 0.011040450250354765,
+  "per_dataset": {
+   "dsads": -0.73,
+   "hapt": -1.98,
+   "harth": -0.33,
+   "mhealth": 0.82,
+   "motionsense": -14.68,
+   "pamap2": -3.42,
+   "realdisp": 5.88,
+   "uschad": -5.94,
+   "wisdm19": -0.51
+  }
+ },
+ "X14 macro-F1 (M4 - M3)": {
+  "n": 9,
+  "mean": -2.388621955470294,
+  "n_positive": 4,
+  "lodo_min": -2.9576396699551073,
+  "lodo_max": -0.876691073161985,
+  "t_lo": -6.57179146535878,
+  "t_hi": 1.7945475544181915,
+  "p_signflip": 0.26171875,
+  "tost_p": 0.3723841029724442,
+  "noninferiority_p": 0.008928493759293303,
+  "per_dataset": {
+   "dsads": 0.95,
+   "hapt": -2.85,
+   "harth": 1.4,
+   "mhealth": 2.16,
+   "motionsense": -14.48,
+   "pamap2": -2.55,
+   "realdisp": 1.56,
+   "uschad": -7.33,
+   "wisdm19": -0.35
+  }
+ }
+}

@@ -16,7 +16,13 @@ windows/
 *.pt
 *.pkl
 *.npz
+# ...except the small revision artefacts that make every revision number recomputable
+!results/revision/evals/*.npz
+!results/revision/common_intervals/*.npz
 M2M_paper_assets_*.zip
+M2M_revision_assets_*.zip
+# AI-filled or personal annotation files are never released (only the blank template)
+annotator2/
 
 # Secrets
 .env

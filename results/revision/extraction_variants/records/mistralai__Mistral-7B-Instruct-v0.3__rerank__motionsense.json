@@ -1,0 +1,30 @@
+{
+  "sampling_rate_hz": 50,
+  "n_participants": 24,
+  "devices": [
+    "iphone 6"
+  ],
+  "sensor_placements": [],
+  "modalities": [
+    "accelerometer",
+    "gyroscope"
+  ],
+  "accelerometer_unit": "m/s^2",
+  "gyroscope_unit": "rad/s",
+  "activities": [
+    "dws",
+    "ups",
+    "wlk",
+    "jog",
+    "std",
+    "sit"
+  ],
+  "protocol_type": "observational",
+  "setting": "laboratory",
+  "_raw": {
+    "acquisition": "{\n  \"sampling_rate_hz\": 50,\n  \"n_participants\": 24,\n  \"devices\": \"iPhone 6\",\n  \"modalities\": \"accelerometer, gyroscope\"\n}",
+    "placement_units": "{\n  \"sensor_placements\": null,\n  \"accelerometer_unit\": \"m/s^2\",\n  \"gyroscope_unit\": \"rad/s\"\n}",
+    "activities": "{\n  \"activities\": [\"dws\", \"ups\", \"wlk\", \"jog\", \"std\", \"sit\"]\n}",
+    "protocol": "{\n  \"protocol_type\": \"observational\",\n  \"setting\": \"laboratory\"\n}"
+  }
+}

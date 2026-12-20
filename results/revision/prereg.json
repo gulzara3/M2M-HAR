@@ -1,0 +1,18 @@
+{
+  "written": "2026-12-18 21:38:25",
+  "outer_fold_runs_finished_at_writing": 0,
+  "hypothesis": "Signal-verified automatic metadata (M3) is practically equivalent to expert metadata (M4), with the expert label mapping held fixed.",
+  "design": "Leave-one-dataset-out over the nine datasets: train on eight, evaluate zero-shot on the ninth, on the common labelled intervals.",
+  "unit_of_analysis": "dataset (seed-averaged difference M4 - M3 in zero-shot accuracy, percentage points); n = 9",
+  "equivalence_margin_points": 3.0,
+  "test": "two one-sided t-tests (TOST) at alpha = 0.05 on the nine dataset-level differences",
+  "margin_rationale": "Three points lie below the mean within-dataset seed standard deviation of the expert condition in the submitted run (4.5 points).",
+  "tuning": "None. Architecture, optimiser, epochs and probe thresholds are those of the submitted run.",
+  "conditions": [
+    "M3_verified",
+    "M4_gold"
+  ],
+  "seeds": [
+    0
+  ]
+}

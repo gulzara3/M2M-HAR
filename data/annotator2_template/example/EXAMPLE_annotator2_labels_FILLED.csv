@@ -1,0 +1,13 @@
+dataset,raw_label,canonical_class,also_defensible,WHY (guidance only; this column is not in the real file)
+example_a,walking_slow,walking,,Speed is not a class of its own in the taxonomy.
+example_a,walking_fast,walking,,Still walking. 'jogging' and 'running' need a flight phase; the label does not say so.
+example_a,sit_to_stand,transition,,"A change between two postures is a transition, not the posture it ends in."
+example_a,stairs_up,ascending stairs,,Copy the class name exactly as in taxonomy.txt.
+example_a,push_ups,exercise (upper body),,A named exercise with no class of its own goes to the exercise class of the body part that does the work.
+example_a,lying_supine,lying,,Variants of a posture map to the posture.
+example_b,Jogging,jogging,running,The taxonomy has both classes. Take the literal one and name the close one as also defensible.
+example_b,Bike,cycling,,
+example_b,Still,other,standing; sitting,"The label does not say which posture. Do not pick one at random: use 'other' and list the defensible classes, separated by a semicolon."
+example_b,Car,car driving,,The taxonomy has one car class; a passenger would still go here.
+example_b,Brushing teeth,brushing teeth,,
+example_b,Vacuuming,vacuum cleaning,house cleaning,Prefer the most specific class that fits; the broader one is also defensible.

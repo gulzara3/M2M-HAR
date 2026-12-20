@@ -1,0 +1,137 @@
+dataset,split,raw_label,gold,embedding,llm_constrained,wordnet,embedding_margin
+hapt,train,laying,lying,sleeping,lying,other,0.005102634429931641
+hapt,train,lie to sit,transition,sitting,lying,other,0.042805373668670654
+hapt,train,lie to stand,transition,standing,lying,other,0.10103106498718262
+hapt,train,sit to lie,transition,sitting,sitting,other,0.0330849289894104
+hapt,train,sit to stand,transition,sitting,sitting,other,0.025876998901367188
+hapt,train,sitting,sitting,sitting,sitting,sitting,0.44372332096099854
+hapt,train,stand to lie,transition,lying,standing,other,0.04709690809249878
+hapt,train,stand to sit,transition,sitting,standing,other,0.03635174036026001
+hapt,train,standing,standing,standing,standing,standing,0.5699248313903809
+hapt,train,walking,walking,walking,walking,walking,0.39456379413604736
+hapt,train,walking downstairs,descending stairs,descending stairs,descending stairs,walking,0.042385101318359375
+hapt,train,walking upstairs,ascending stairs,ascending stairs,ascending stairs,walking,0.03854632377624512
+pamap2,train,Nordic walking,nordic walking,nordic walking,nordic walking,nordic walking,0.39456361532211304
+pamap2,train,ascending stairs,ascending stairs,ascending stairs,ascending stairs,ascending stairs,0.06499087810516357
+pamap2,train,cycling,cycling,cycling,cycling,cycling,0.3546731472015381
+pamap2,train,descending stairs,descending stairs,descending stairs,descending stairs,descending stairs,0.06499093770980835
+pamap2,train,ironing,ironing,ironing,ironing,ironing,0.44296973943710327
+pamap2,train,lying,lying,lying,lying,lying,0.5332513451576233
+pamap2,train,rope jumping,rope jumping,rope jumping,rope jumping,rope jumping,0.28281229734420776
+pamap2,train,running,running,running,running,running,0.15319615602493286
+pamap2,train,sitting,sitting,sitting,sitting,sitting,0.44372332096099854
+pamap2,train,standing,standing,standing,standing,standing,0.5699248313903809
+pamap2,train,vacuum cleaning,vacuum cleaning,vacuum cleaning,vacuum cleaning,vacuum cleaning,0.34222978353500366
+pamap2,train,walking,walking,walking,walking,walking,0.39456379413604736
+wisdm19,train,brushing teeth,brushing teeth,brushing teeth,brushing teeth,brushing teeth,0.5679153203964233
+wisdm19,train,clapping,clapping,clapping,clapping,clapping,0.582618772983551
+wisdm19,train,dribbling (basketball),playing sport,playing sport,other,other,0.14321225881576538
+wisdm19,train,drinking from cup,drinking,drinking,drinking,drinking,0.13927823305130005
+wisdm19,train,eating chips,eating,eating,eating,eating,0.18583640456199646
+wisdm19,train,eating pasta,eating,eating,eating,eating,0.15792357921600342
+wisdm19,train,eating sandwich,eating,eating,eating,eating,0.22060108184814453
+wisdm19,train,eating soup,eating,eating,eating,eating,0.16296744346618652
+wisdm19,train,folding clothes,folding laundry,folding laundry,folding laundry,folding laundry,0.3420413136482239
+wisdm19,train,jogging,jogging,jogging,jogging,jogging,0.15319621562957764
+wisdm19,train,kicking (soccer ball),playing sport,playing sport,other,other,0.16496509313583374
+wisdm19,train,playing catch with tennis ball,playing sport,playing sport,other,playing sport,0.18554186820983887
+wisdm19,train,sitting,sitting,sitting,sitting,sitting,0.44372332096099854
+wisdm19,train,stairs,ascending stairs,ascending stairs,ascending stairs,ascending stairs,0.001514732837677002
+wisdm19,train,standing,standing,standing,standing,standing,0.5699248313903809
+wisdm19,train,typing,writing/typing,writing/typing,other,other,0.36346274614334106
+wisdm19,train,walking,walking,walking,walking,walking,0.39456379413604736
+wisdm19,train,writing,writing/typing,writing/typing,writing/typing,other,0.3341197371482849
+dsads,train,ascending stairs,ascending stairs,ascending stairs,ascending stairs,ascending stairs,0.06499087810516357
+dsads,train,cycling on exercise bike (horizontal),cycling,cycling,cycling,cycling,0.13569587469100952
+dsads,train,cycling on exercise bike (vertical),cycling,cycling,cycling,cycling,0.12854930758476257
+dsads,train,descending stairs,descending stairs,descending stairs,descending stairs,descending stairs,0.06499093770980835
+dsads,train,exercising on cross trainer,exercise (lower body),jogging,exercise (upper body),computer work,0.04313364624977112
+dsads,train,exercising on stepper,exercise (lower body),walking,exercise (lower body),computer work,0.0055204033851623535
+dsads,train,jumping,jumping,jumping,jumping,jumping,0.282812237739563
+dsads,train,lying on back,lying,sitting,lying,lying,0.15898361802101135
+dsads,train,lying on right side,lying,sitting,lying,lying,0.15025320649147034
+dsads,train,moving around in elevator,elevator,elevator,transition,elevator,0.13996201753616333
+dsads,train,playing basketball,playing sport,playing sport,playing sport,playing sport,0.284462571144104
+dsads,train,rowing,rowing,rowing,rowing,rowing,0.36412888765335083
+dsads,train,running on treadmill (8 km/h),running,jogging,running,running,0.08098334074020386
+dsads,train,sitting,sitting,sitting,sitting,sitting,0.44372332096099854
+dsads,train,standing,standing,standing,standing,standing,0.5699248313903809
+dsads,train,standing in elevator still,elevator,elevator,standing,standing,0.11655005812644958
+dsads,train,walking in parking lot,walking,walking,walking,walking,0.08043283224105835
+dsads,train,walking on treadmill (15 deg incline),walking,walking,walking,walking,0.01292198896408081
+dsads,train,"walking on treadmill (flat, 4 km/h)",walking,jogging,walking,walking,0.018062710762023926
+realdisp,train,arms inner rotation,exercise (upper body),exercise (upper body),other,other,0.04641300439834595
+realdisp,train,cycling,cycling,cycling,cycling,cycling,0.3546731472015381
+realdisp,train,elliptical bike,cycling,cycling,exercise (upper body),other,0.18101716041564941
+realdisp,train,frontal crossing of arms,exercise (upper body),exercise (upper body),other,other,0.08761510252952576
+realdisp,train,frontal elevation of arms,exercise (upper body),exercise (upper body),other,other,0.12601524591445923
+realdisp,train,frontal hand claps,exercise (upper body),clapping,other,other,0.32346493005752563
+realdisp,train,heels (alternating) to the backside,exercise (lower body),jogging,other,other,0.0007808506488800049
+realdisp,train,jogging,jogging,jogging,jogging,jogging,0.15319621562957764
+realdisp,train,jump front and back,jumping,jumping,other,jumping,0.157700777053833
+realdisp,train,jump legs/arms open/closed,jumping,jumping,other,jumping,0.11481767892837524
+realdisp,train,jump rope,rope jumping,rope jumping,other,rope jumping,0.23205870389938354
+realdisp,train,jump sideways,jumping,jumping,other,jumping,0.10346245765686035
+realdisp,train,jump up,jumping,jumping,other,jumping,0.17185354232788086
+realdisp,train,knees (alternating) bending forward,exercise (lower body),exercise (lower body),other,other,0.056334108114242554
+realdisp,train,knees (alternating) to the breast,exercise (lower body),exercise (lower body),other,other,0.06738054752349854
+realdisp,train,knees bending (crouching),exercise (lower body),exercise (lower body),other,other,0.04724550247192383
+realdisp,train,lateral bend,exercise (upper body),rope jumping,other,other,0.0018242746591567993
+realdisp,train,lateral bend with arm up,exercise (upper body),exercise (upper body),other,other,0.041873157024383545
+realdisp,train,lateral elevation of arms,exercise (upper body),exercise (upper body),other,other,0.000737607479095459
+realdisp,train,reach heels backwards,exercise (lower body),jumping,other,other,0.03062531352043152
+realdisp,train,repetitive forward stretching,exercise (upper body),exercise (upper body),other,other,0.014007866382598877
+realdisp,train,rotation on the knees,exercise (lower body),exercise (lower body),other,other,0.059197455644607544
+realdisp,train,rowing,rowing,rowing,rowing,rowing,0.36412888765335083
+realdisp,train,running,running,running,running,running,0.15319615602493286
+realdisp,train,shoulders high-amplitude rotation,exercise (upper body),exercise (upper body),other,other,0.10780662298202515
+realdisp,train,shoulders low-amplitude rotation,exercise (upper body),exercise (upper body),other,other,0.03891634941101074
+realdisp,train,trunk twist (arms outstretched),exercise (upper body),rope jumping,other,other,0.04635554552078247
+realdisp,train,trunk twist (elbows bent),exercise (upper body),exercise (upper body),other,other,0.00561639666557312
+realdisp,train,upper trunk and lower body opposite twist,exercise (upper body),exercise (lower body),other,other,0.030347764492034912
+realdisp,train,waist bends (reach foot with opposite hand),exercise (upper body),exercise (lower body),other,other,0.10567870736122131
+realdisp,train,waist bends forward,exercise (upper body),exercise (lower body),other,other,0.04537832736968994
+realdisp,train,waist rotation,exercise (upper body),exercise (lower body),other,other,0.01659214496612549
+realdisp,train,walking,walking,walking,walking,walking,0.39456379413604736
+mhealth,held-out,climbing stairs,ascending stairs,ascending stairs,ascending stairs,ascending stairs,0.029007673263549805
+mhealth,held-out,cycling,cycling,cycling,cycling,cycling,0.3546731472015381
+mhealth,held-out,frontal elevation of arms,exercise (upper body),exercise (upper body),exercise (upper body),other,0.12601524591445923
+mhealth,held-out,jogging,jogging,jogging,jogging,jogging,0.15319621562957764
+mhealth,held-out,jump front and back,jumping,jumping,jumping,jumping,0.157700777053833
+mhealth,held-out,knees bending (crouching),exercise (lower body),exercise (lower body),transition,other,0.04724550247192383
+mhealth,held-out,lying down,lying,sitting,lying,lying,0.1243409514427185
+mhealth,held-out,running,running,running,running,running,0.15319615602493286
+mhealth,held-out,sitting and relaxing,sitting,sitting,sitting,sitting,0.21656864881515503
+mhealth,held-out,standing still,standing,standing,standing,standing,0.07124525308609009
+mhealth,held-out,waist bends forward,exercise (upper body),exercise (lower body),transition,other,0.04537832736968994
+mhealth,held-out,walking,walking,walking,walking,walking,0.39456379413604736
+uschad,held-out,elevator down,elevator,elevator,elevator,elevator,0.17085051536560059
+uschad,held-out,elevator up,elevator,elevator,elevator,elevator,0.19830238819122314
+uschad,held-out,jumping up,jumping,jumping,jumping,jumping,0.23777896165847778
+uschad,held-out,running forward,running,running,running,running,0.11591702699661255
+uschad,held-out,sitting,sitting,sitting,sitting,sitting,0.44372332096099854
+uschad,held-out,sleeping,sleeping,sleeping,sleeping,sleeping,0.3385716676712036
+uschad,held-out,standing,standing,standing,standing,standing,0.5699248313903809
+uschad,held-out,walking downstairs,descending stairs,descending stairs,descending stairs,walking,0.042385101318359375
+uschad,held-out,walking forward,walking,walking,walking,walking,0.18189752101898193
+uschad,held-out,walking left,walking,walking,walking,walking,0.2103894054889679
+uschad,held-out,walking right,walking,walking,walking,walking,0.2672218084335327
+uschad,held-out,walking upstairs,ascending stairs,ascending stairs,ascending stairs,walking,0.03854632377624512
+harth,held-out,ascending stairs,ascending stairs,ascending stairs,ascending stairs,ascending stairs,0.06499087810516357
+harth,held-out,cycling (sit),cycling,cycling,cycling,cycling,0.20573881268501282
+harth,held-out,"cycling (sit, inactive)",cycling,cycling,cycling,cycling,0.203809916973114
+harth,held-out,cycling (stand),cycling,cycling,cycling,cycling,0.1785770058631897
+harth,held-out,"cycling (stand, inactive)",cycling,cycling,cycling,cycling,0.23056286573410034
+harth,held-out,descending stairs,descending stairs,descending stairs,descending stairs,descending stairs,0.06499093770980835
+harth,held-out,lying,lying,lying,lying,lying,0.5332513451576233
+harth,held-out,running,running,running,running,running,0.15319615602493286
+harth,held-out,shuffling,shuffling,shuffling,shuffling,shuffling,0.5821282863616943
+harth,held-out,sitting,sitting,sitting,sitting,sitting,0.44372332096099854
+harth,held-out,standing,standing,standing,standing,standing,0.5699248313903809
+harth,held-out,walking,walking,walking,walking,walking,0.39456379413604736
+motionsense,held-out,jogging,jogging,jogging,jogging,jogging,0.15319621562957764
+motionsense,held-out,sitting,sitting,sitting,sitting,sitting,0.44372332096099854
+motionsense,held-out,standing,standing,standing,standing,standing,0.5699248313903809
+motionsense,held-out,walking,walking,walking,walking,walking,0.39456379413604736
+motionsense,held-out,walking downstairs,descending stairs,descending stairs,descending stairs,walking,0.042385101318359375
+motionsense,held-out,walking upstairs,ascending stairs,ascending stairs,ascending stairs,walking,0.03854632377624512

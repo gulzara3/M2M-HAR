@@ -21,3 +21,5 @@ jobs:
         run: pytest -q
       - name: Regenerate paper statistics
         run: make analysis
+      - name: Recompute revision statistics
+        run: python analysis/revision_stats.py

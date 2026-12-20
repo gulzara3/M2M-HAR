@@ -1,0 +1,49 @@
+{
+  "sampling_rate_hz": 100,
+  "n_participants": 9,
+  "devices": [
+    "colibri wireless inertial measurement units (imu)",
+    "hr-monitor"
+  ],
+  "sensor_placements": [
+    "over the wrist on the dominant arm",
+    "chest",
+    "dominant side's ankle"
+  ],
+  "modalities": [
+    "accelerometer",
+    "gyroscope",
+    "magnetometer",
+    "heart rate"
+  ],
+  "accelerometer_unit": "m/s^2",
+  "gyroscope_unit": "rad/s",
+  "activities": [
+    "lying",
+    "sitting",
+    "standing",
+    "ironing",
+    "vacuum cleaning",
+    "ascending stairs",
+    "descending stairs",
+    "normal walk",
+    "nordic walking",
+    "cycling",
+    "running",
+    "rope jumping",
+    "watching tv",
+    "computer work",
+    "car driving",
+    "folding laundry",
+    "house cleaning",
+    "playing soccer"
+  ],
+  "protocol_type": "observational",
+  "setting": "laboratory",
+  "_raw": {
+    "acquisition": "{\n  \"sampling_rate_hz\": 100,\n  \"n_participants\": 9,\n  \"devices\": \"Colibri wireless inertial measurement units (IMU), HR-monitor\",\n  \"modalities\": \"accelerometer, gyroscope, magnetometer, heart rate\"\n}",
+    "placement_units": "{\n  \"sensor_placements\": [\"over the wrist on the dominant arm\", \"chest\", \"dominant side's ankle\"],\n  \"accelerometer_unit\": \"m/s^2\",\n  \"gyroscope_unit\": \"rad/s\"\n}",
+    "activities": "{\n  \"activities\": [\n    \"lying\",\n    \"sitting\",\n    \"standing\",\n    \"ironing\",\n    \"vacuum cleaning\",\n    \"ascending stairs\",\n    \"descending stairs\",\n    \"normal walk\",\n    \"Nordic walking\",\n    \"cycling\",\n    \"running\",\n    \"rope jumping\",\n    \"watching TV\",\n    \"computer work\",\n    \"car driving\",\n    \"folding laundry\",\n    \"house cleaning\",\n    \"playing soccer\"\n  ]\n}",
+    "protocol": "{\n  \"protocol_type\": \"observational\",\n  \"setting\": \"laboratory\"\n}"
+  }
+}

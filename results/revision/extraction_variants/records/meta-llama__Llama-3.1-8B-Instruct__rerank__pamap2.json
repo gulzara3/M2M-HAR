@@ -1,0 +1,52 @@
+{
+  "sampling_rate_hz": 100,
+  "n_participants": 9,
+  "devices": [
+    "colibri wireless imus",
+    "hr-monitor",
+    "companion unit (viliv s5 umpc)"
+  ],
+  "sensor_placements": [
+    "body locations where sensors were worn (e.g. 'waist'",
+    "'chest'",
+    "'right wrist'",
+    "'ankle'",
+    "'front trouser pocket')."
+  ],
+  "modalities": [
+    "accelerometer",
+    "gyroscope",
+    "magnetometer",
+    "heart rate",
+    "temperature"
+  ],
+  "accelerometer_unit": "ms-2, scale: \u00b116g, resolution: 13-bit",
+  "gyroscope_unit": "rad/s",
+  "activities": [
+    "standing",
+    "walking",
+    "running",
+    "cycling",
+    "nordic walking",
+    "watching tv",
+    "computer work",
+    "car driving",
+    "ascending stairs",
+    "descending stairs",
+    "vacuum cleaning",
+    "ironing",
+    "folding laundry",
+    "house cleaning",
+    "playing soccer",
+    "rope jumping",
+    "other (transient activities)"
+  ],
+  "protocol_type": "one of 'experimental' (scripted activities), 'observational' (free-living), 'survey', or null.",
+  "setting": "one of 'laboratory', 'free-living', 'both', or null.",
+  "_raw": {
+    "acquisition": "{\n  \"sampling_rate_hz\": 100,\n  \"n_participants\": 9,\n  \"devices\": \"Colibri wireless IMUs, HR-monitor, Companion unit (Viliv S5 UMPC)\",\n  \"modalities\": \"accelerometer, gyroscope, magnetometer, heart rate, temperature\"\n}",
+    "placement_units": "{\n  \"sensor_placements\": \"Body locations where sensors were worn (e.g. 'waist', 'chest', 'right wrist', 'ankle', 'front trouser pocket').\",\n  \"accelerometer_unit\": \"ms-2, scale: \u00b116g, resolution: 13-bit\",\n  \"gyroscope_unit\": \"rad/s\"\n}",
+    "activities": "{\n  \"activities\": \"standing, walking, running, cycling, Nordic walking, watching TV, computer work, car driving, ascending stairs, descending stairs, vacuum cleaning, ironing, folding laundry, house cleaning, playing soccer, rope jumping, other (transient activities)\"\n}",
+    "protocol": "{\n  \"protocol_type\": \"One of 'experimental' (scripted activities), 'observational' (free-living), 'survey', or null.\",\n  \"setting\": \"One of 'laboratory', 'free-living', 'both', or null.\"\n}"
+  }
+}

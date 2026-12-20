@@ -1,0 +1,7 @@
+dataset,raw_label,gold,transition_error
+hapt,lie to sit,transition,sitting
+hapt,lie to stand,transition,standing
+hapt,sit to lie,transition,lying
+hapt,sit to stand,transition,standing
+hapt,stand to lie,transition,lying
+hapt,stand to sit,transition,sitting
