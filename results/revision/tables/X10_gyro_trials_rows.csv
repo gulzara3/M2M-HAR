@@ -1,0 +1,255 @@
+dataset,state,subset,detail,reference,reference_source,sessions,heuristic,p99,physics,physics_ratio,physics_pairs,heuristic_outcome,physics_outcome,combined_outcome
+hapt,native,all sessions,all sessions,rad/s,physics,400,rad/s,1.4366893768310547,rad/s,0.4025325768588957,45497,correct,correct,correct
+hapt,native,static activities,static activities,rad/s,physics,400,rad/s,1.067112922668457,rad/s,0.5992978481864548,40688,correct,correct,correct
+hapt,native,dynamic activities,dynamic activities,rad/s,physics,400,rad/s,1.6037640571594238,,0.25940126098223715,50168,correct,abstain,review
+hapt,native,label,label: laying,rad/s,physics,120,rad/s,0.1474582850933075,,0.3847346314151133,7667,correct,abstain,review
+hapt,native,label,label: lie to sit,rad/s,physics,60,rad/s,1.550275206565857,rad/s,0.7563890181149185,9335,correct,correct,correct
+hapt,native,label,label: lie to stand,rad/s,physics,58,rad/s,1.6403305530548096,rad/s,0.8192965510770928,8584,correct,correct,correct
+hapt,native,label,label: sit to lie,rad/s,physics,60,rad/s,1.5378471612930298,rad/s,0.7114687567254543,10206,correct,correct,correct
+hapt,native,label,label: sit to stand,rad/s,physics,62,rad/s,1.5146205425262451,rad/s,0.754041913047058,4671,correct,correct,correct
+hapt,native,label,label: sitting,rad/s,physics,120,rad/s,0.13715451955795288,,0.3974224097030189,5846,correct,abstain,review
+hapt,native,label,label: stand to lie,rad/s,physics,58,rad/s,1.6673657894134521,rad/s,0.7145090572334006,11828,correct,correct,correct
+hapt,native,label,label: stand to sit,rad/s,physics,60,rad/s,1.2628111839294434,rad/s,0.6632137583271882,7234,correct,correct,correct
+hapt,native,label,label: standing,rad/s,physics,120,rad/s,0.37782013416290283,,0.2659793706423821,10510,correct,abstain,review
+hapt,native,label,label: walking,rad/s,physics,127,rad/s,1.2423410415649414,,0.1982081583535425,35950,correct,abstain,review
+hapt,native,label,label: walking downstairs,rad/s,physics,186,rad/s,1.8009986877441406,,0.2939431218257642,9156,correct,abstain,review
+hapt,native,label,label: walking upstairs,rad/s,physics,183,rad/s,1.487261414527893,rad/s,0.48279417513227246,19299,correct,correct,correct
+hapt,flipped,all sessions,all sessions,deg/s,physics,400,deg/s,82.31623840332031,deg/s,23.063417816262156,45497,correct,correct,correct
+hapt,flipped,static activities,static activities,deg/s,physics,400,deg/s,61.14106369018555,deg/s,34.33723784460244,40688,correct,correct,correct
+hapt,flipped,dynamic activities,dynamic activities,deg/s,physics,400,deg/s,91.888916015625,,14.862597625909451,50168,correct,abstain,review
+hapt,flipped,label,label: laying,deg/s,physics,120,rad/s,8.448738098144531,,22.04367132160256,7667,false,abstain,review
+hapt,flipped,label,label: lie to sit,deg/s,physics,60,deg/s,88.82422637939453,deg/s,43.33789924575573,9335,correct,correct,correct
+hapt,flipped,label,label: lie to stand,deg/s,physics,58,deg/s,93.98401641845703,deg/s,46.942235011305286,8584,correct,correct,correct
+hapt,flipped,label,label: sit to lie,deg/s,physics,60,deg/s,88.11215209960938,deg/s,40.76415758351669,10206,correct,correct,correct
+hapt,flipped,label,label: sit to stand,deg/s,physics,62,deg/s,86.7813720703125,deg/s,43.20341881198841,4671,correct,correct,correct
+hapt,flipped,label,label: sitting,deg/s,physics,120,rad/s,7.858375072479248,,22.77062723575629,5846,false,abstain,review
+hapt,flipped,label,label: stand to lie,deg/s,physics,58,deg/s,95.53302001953125,deg/s,40.93835400745405,11828,correct,correct,correct
+hapt,flipped,label,label: stand to sit,deg/s,physics,60,deg/s,72.35375213623047,deg/s,37.99934976067925,7234,correct,correct,correct
+hapt,flipped,label,label: standing,deg/s,physics,120,deg/s,21.647499084472656,,15.239495499101116,10510,correct,abstain,review
+hapt,flipped,label,label: walking,deg/s,physics,127,deg/s,71.18090057373047,,11.356490982374346,35950,correct,abstain,review
+hapt,flipped,label,label: walking downstairs,deg/s,physics,186,deg/s,103.18962097167969,,16.841700536121643,9156,correct,abstain,review
+hapt,flipped,label,label: walking upstairs,deg/s,physics,183,deg/s,85.21380615234375,deg/s,27.662069678507187,19299,correct,correct,correct
+pamap2,native,all sessions,all sessions,rad/s,physics,107,rad/s,3.8754589557647705,rad/s,0.46772198591534164,538684,correct,correct,correct
+pamap2,native,static activities,static activities,rad/s,physics,32,rad/s,1.2145075798034668,rad/s,0.4730975449629764,160558,correct,correct,correct
+pamap2,native,dynamic activities,dynamic activities,rad/s,physics,67,rad/s,5.38742208480835,rad/s,0.42931813354169757,285129,correct,correct,correct
+pamap2,native,label,label: Nordic walking,rad/s,physics,7,rad/s,6.005588531494141,rad/s,0.5582659891701347,18372,correct,correct,correct
+pamap2,native,label,label: ascending stairs,rad/s,physics,16,rad/s,4.567590713500977,rad/s,0.5231236941314601,69585,correct,correct,correct
+pamap2,native,label,label: cycling,rad/s,physics,7,rad/s,2.243739604949951,,0.26615736947005664,77218,correct,abstain,review
+pamap2,native,label,label: descending stairs,rad/s,physics,17,rad/s,5.38742208480835,rad/s,0.4103611028740978,74331,correct,correct,correct
+pamap2,native,label,label: ironing,rad/s,physics,8,rad/s,2.4923105239868164,rad/s,0.4723767634406091,77384,correct,correct,correct
+pamap2,native,label,label: lying,rad/s,physics,8,rad/s,1.026376485824585,rad/s,0.4973113407333427,18817,correct,correct,correct
+pamap2,native,label,label: rope jumping,rad/s,physics,6,rad/s,6.100478649139404,rad/s,0.48739009471246575,8757,correct,correct,correct
+pamap2,native,label,label: running,rad/s,physics,6,rad/s,8.079821586608887,rad/s,0.596062354552778,8413,correct,correct,correct
+pamap2,native,label,label: sitting,rad/s,physics,8,rad/s,0.9409841299057007,rad/s,0.4442174239358593,31775,correct,correct,correct
+pamap2,native,label,label: standing,rad/s,physics,8,rad/s,1.2982759475708008,rad/s,0.4900402096080697,32582,correct,correct,correct
+pamap2,native,label,label: vacuum cleaning,rad/s,physics,8,rad/s,3.0109317302703857,rad/s,0.5655767114568757,92997,correct,correct,correct
+pamap2,native,label,label: walking,rad/s,physics,8,rad/s,5.986358642578125,,0.8178870833211932,28453,correct,abstain,review
+pamap2,flipped,all sessions,all sessions,deg/s,physics,107,deg/s,222.04745483398438,deg/s,26.79849614589636,538684,correct,correct,correct
+pamap2,flipped,static activities,static activities,deg/s,physics,32,deg/s,69.5861587524414,deg/s,27.106492896964006,160558,correct,correct,correct
+pamap2,flipped,dynamic activities,dynamic activities,deg/s,physics,67,deg/s,308.6765441894531,deg/s,24.598117607893524,285129,correct,correct,correct
+pamap2,flipped,label,label: Nordic walking,deg/s,physics,7,deg/s,344.09490966796875,deg/s,31.98628540304209,18372,correct,correct,correct
+pamap2,flipped,label,label: ascending stairs,deg/s,physics,16,deg/s,261.70367431640625,deg/s,29.97278023677767,69585,correct,correct,correct
+pamap2,flipped,label,label: cycling,deg/s,physics,7,deg/s,128.5568084716797,,15.249694191460804,77218,correct,abstain,review
+pamap2,flipped,label,label: descending stairs,deg/s,physics,17,deg/s,308.6765441894531,deg/s,23.51195950178462,74331,correct,correct,correct
+pamap2,flipped,label,label: ironing,deg/s,physics,8,deg/s,142.79888916015625,deg/s,27.065195306941284,77384,correct,correct,correct
+pamap2,flipped,label,label: lying,deg/s,physics,8,deg/s,58.807044982910156,deg/s,28.493841383303316,18817,correct,correct,correct
+pamap2,flipped,label,label: rope jumping,deg/s,physics,6,deg/s,349.53167724609375,deg/s,27.925395785787902,8757,correct,correct,correct
+pamap2,flipped,label,label: running,deg/s,physics,6,deg/s,462.939697265625,deg/s,34.151857524051785,8413,correct,correct,correct
+pamap2,flipped,label,label: sitting,deg/s,physics,8,deg/s,53.91442108154297,deg/s,25.451783927626593,31775,correct,correct,correct
+pamap2,flipped,label,label: standing,deg/s,physics,8,deg/s,74.3857421875,deg/s,28.077236120597384,32582,correct,correct,correct
+pamap2,flipped,label,label: vacuum cleaning,deg/s,physics,8,deg/s,172.51368713378906,deg/s,32.40515900116093,92997,correct,correct,correct
+pamap2,flipped,label,label: walking,deg/s,physics,8,deg/s,342.9930725097656,,46.86147815999982,28453,correct,abstain,review
+dsads,native,all sessions,all sessions,rad/s,physics,152,rad/s,2.1844520568847656,rad/s,0.603890552696694,1128503,correct,correct,correct
+dsads,native,static activities,static activities,rad/s,physics,56,rad/s,0.11167040467262268,rad/s,0.4408422458581768,181912,correct,correct,correct
+dsads,native,dynamic activities,dynamic activities,rad/s,physics,96,rad/s,2.537101984024048,rad/s,0.6311162888671764,946591,correct,correct,correct
+dsads,native,label,label: ascending stairs,rad/s,physics,8,rad/s,2.1990513801574707,,0.7963257926666704,72698,correct,abstain,review
+dsads,native,label,label: cycling on exercise bike (horizontal),rad/s,physics,8,rad/s,2.59375,rad/s,0.5176331897312649,75060,correct,correct,correct
+dsads,native,label,label: cycling on exercise bike (vertical),rad/s,physics,8,rad/s,2.409301280975342,rad/s,0.6579601930814756,113762,correct,correct,correct
+dsads,native,label,label: descending stairs,rad/s,physics,8,rad/s,1.8271074295043945,,0.34455034259776385,64050,correct,abstain,review
+dsads,native,label,label: exercising on cross trainer,rad/s,physics,8,rad/s,2.5769529342651367,rad/s,0.5998304458219159,73987,correct,correct,correct
+dsads,native,label,label: exercising on stepper,rad/s,physics,8,rad/s,2.042550563812256,rad/s,0.7452801155468002,117863,correct,correct,correct
+dsads,native,label,label: jumping,rad/s,physics,8,rad/s,3.0213520526885986,,0.288154098991913,16410,correct,abstain,review
+dsads,native,label,label: lying on back,rad/s,physics,8,rad/s,0.041988007724285126,,0.3935062758742367,1566,correct,abstain,review
+dsads,native,label,label: lying on right side,rad/s,physics,8,rad/s,0.039644755423069,rad/s,0.5170817040226352,883,correct,correct,correct
+dsads,native,label,label: moving around in elevator,rad/s,physics,8,rad/s,2.445456027984619,rad/s,0.4453342743491726,93759,correct,correct,correct
+dsads,native,label,label: playing basketball,rad/s,physics,8,rad/s,6.509764194488525,rad/s,0.4600393103216712,74550,correct,correct,correct
+dsads,native,label,label: rowing,rad/s,physics,8,rad/s,1.6846539974212646,rad/s,0.6790916471337112,160294,correct,correct,correct
+dsads,native,label,label: running on treadmill (8 km/h),rad/s,physics,8,rad/s,4.905452728271484,rad/s,0.4387548290759938,11097,correct,correct,correct
+dsads,native,label,label: sitting,rad/s,physics,8,rad/s,0.06573016941547394,rad/s,0.4807912827886549,2354,correct,correct,correct
+dsads,native,label,label: standing,rad/s,physics,8,rad/s,0.08433112502098083,,0.21871281090913594,2603,correct,abstain,review
+dsads,native,label,label: standing in elevator still,rad/s,physics,8,rad/s,0.12990665435791016,,0.27157347710158375,6197,correct,abstain,review
+dsads,native,label,label: walking in parking lot,rad/s,physics,8,rad/s,2.5667619705200195,,0.555753691120018,74087,correct,abstain,review
+dsads,native,label,label: walking on treadmill (15 deg incline),rad/s,physics,8,rad/s,2.724050521850586,rad/s,0.7276704193290613,85120,correct,correct,correct
+dsads,native,label,"label: walking on treadmill (flat, 4 km/h)",rad/s,physics,8,rad/s,2.9005560874938965,rad/s,0.5764501881764095,82163,correct,correct,correct
+dsads,flipped,all sessions,all sessions,deg/s,physics,152,deg/s,125.1598892211914,deg/s,34.60038027504869,1128503,correct,correct,correct
+dsads,flipped,static activities,static activities,deg/s,physics,56,rad/s,6.398242950439453,deg/s,25.258400578740087,181912,false,correct,correct
+dsads,flipped,dynamic activities,dynamic activities,deg/s,physics,96,deg/s,145.365234375,deg/s,36.16030045032465,946591,correct,correct,correct
+dsads,flipped,label,label: ascending stairs,deg/s,physics,8,deg/s,125.99636840820312,,45.62610728844297,72698,correct,abstain,review
+dsads,flipped,label,label: cycling on exercise bike (horizontal),deg/s,physics,8,deg/s,148.61093139648438,deg/s,29.658197692321462,75060,correct,correct,correct
+dsads,flipped,label,label: cycling on exercise bike (vertical),deg/s,physics,8,deg/s,138.04281616210938,deg/s,37.69834276184583,113762,correct,correct,correct
+dsads,flipped,label,label: descending stairs,deg/s,physics,8,deg/s,104.685546875,,19.741280827585502,64050,correct,abstain,review
+dsads,flipped,label,label: exercising on cross trainer,deg/s,physics,8,deg/s,147.64854431152344,deg/s,34.36775386046915,73987,correct,correct,correct
+dsads,flipped,label,label: exercising on stepper,deg/s,physics,8,deg/s,117.02952575683594,deg/s,42.70140563745106,117863,correct,correct,correct
+dsads,flipped,label,label: jumping,deg/s,physics,8,deg/s,173.1107177734375,,16.510014353437015,16410,correct,abstain,review
+dsads,flipped,label,label: lying on back,deg/s,physics,8,rad/s,2.405735492706299,,22.546248917782073,1566,false,abstain,review
+dsads,flipped,label,label: lying on right side,deg/s,physics,8,rad/s,2.271477222442627,deg/s,29.62659961852207,883,false,correct,correct
+dsads,flipped,label,label: moving around in elevator,deg/s,physics,8,deg/s,140.11431884765625,deg/s,25.51577463251953,93759,correct,correct,correct
+dsads,flipped,label,label: playing basketball,deg/s,physics,8,deg/s,372.9820251464844,deg/s,26.3583114914604,74550,correct,correct,correct
+dsads,flipped,label,label: rowing,deg/s,physics,8,deg/s,96.52356719970703,deg/s,38.90908570784106,160294,correct,correct,correct
+dsads,flipped,label,label: running on treadmill (8 km/h),deg/s,physics,8,deg/s,281.061767578125,deg/s,25.138799541620134,11097,correct,correct,correct
+dsads,flipped,label,label: sitting,deg/s,physics,8,rad/s,3.766061544418335,deg/s,27.547311959766105,2354,false,correct,correct
+dsads,flipped,label,label: standing,deg/s,physics,8,rad/s,4.831817626953125,,12.531321321632483,2603,false,abstain,review
+dsads,flipped,label,label: standing in elevator still,deg/s,physics,8,rad/s,7.443102836608887,,15.560014450552421,6197,false,abstain,review
+dsads,flipped,label,label: walking in parking lot,deg/s,physics,8,deg/s,147.0646209716797,,31.842341341167298,74087,correct,abstain,review
+dsads,flipped,label,label: walking on treadmill (15 deg incline),deg/s,physics,8,deg/s,156.07659912109375,deg/s,41.69244438502016,85120,correct,correct,correct
+dsads,flipped,label,"label: walking on treadmill (flat, 4 km/h)",deg/s,physics,8,deg/s,166.1896209716797,deg/s,33.028163457400254,82163,correct,correct,correct
+realdisp,native,all sessions,all sessions,rad/s,physics,400,rad/s,4.1396894454956055,rad/s,0.5427373102070715,1764353,correct,correct,correct
+realdisp,native,static activities,static activities,rad/s,physics,29,rad/s,5.384359836578369,rad/s,0.5327612790762797,145116,correct,correct,correct
+realdisp,native,dynamic activities,dynamic activities,rad/s,physics,200,rad/s,4.902139663696289,rad/s,0.5726221357203759,1185671,correct,correct,correct
+realdisp,native,label,label: arms inner rotation,rad/s,physics,16,rad/s,11.193015098571777,rad/s,0.7726270940731145,27607,correct,correct,correct
+realdisp,native,label,label: cycling,rad/s,physics,12,rad/s,3.5687971115112305,rad/s,0.429579999015205,171186,correct,correct,correct
+realdisp,native,label,label: elliptical bike,rad/s,physics,12,rad/s,3.6151418685913086,,0.5972143681893091,85193,correct,abstain,review
+realdisp,native,label,label: frontal crossing of arms,rad/s,physics,15,rad/s,3.4451541900634766,,0.22522435666244978,61514,correct,abstain,review
+realdisp,native,label,label: frontal elevation of arms,rad/s,physics,15,rad/s,4.411604881286621,,0.28246216466557056,40423,correct,abstain,review
+realdisp,native,label,label: frontal hand claps,rad/s,physics,15,rad/s,5.8592939376831055,rad/s,0.4349164409480077,67727,correct,correct,correct
+realdisp,native,label,label: heels (alternating) to the backside,rad/s,physics,16,rad/s,9.24462890625,,1.0801520354677308,2159,correct,abstain,review
+realdisp,native,label,label: jogging,rad/s,physics,16,rad/s,5.496769428253174,,0.5625093908984331,39554,correct,abstain,review
+realdisp,native,label,label: jump front and back,rad/s,physics,16,rad/s,4.929415225982666,,0.631407161093485,989,correct,abstain,review
+realdisp,native,label,label: jump legs/arms open/closed,rad/s,physics,17,rad/s,8.593676567077637,rad/s,1.6373009820093574,5339,correct,correct,correct
+realdisp,native,label,label: jump rope,rad/s,physics,16,rad/s,6.625102996826172,,0.559677043014851,208,correct,abstain,review
+realdisp,native,label,label: jump sideways,rad/s,physics,16,rad/s,4.666679382324219,,0.373490155206875,625,correct,abstain,review
+realdisp,native,label,label: jump up,rad/s,physics,16,rad/s,4.344890117645264,,,199,correct,abstain,review
+realdisp,native,label,label: knees (alternating) bending forward,rad/s,physics,16,rad/s,3.732250928878784,rad/s,0.4798575318730633,77335,correct,correct,correct
+realdisp,native,label,label: knees (alternating) to the breast,rad/s,physics,16,rad/s,7.123308181762695,,0.5526925281606536,721,correct,abstain,review
+realdisp,native,label,label: knees bending (crouching),rad/s,physics,16,rad/s,2.796764850616455,rad/s,0.7585029021428277,70407,correct,correct,correct
+realdisp,native,label,label: lateral bend,rad/s,physics,30,rad/s,1.8176424503326416,rad/s,0.5300276140950145,83781,correct,correct,correct
+realdisp,native,label,label: lateral bend with arm up,rad/s,physics,30,rad/s,3.033757209777832,rad/s,0.5568242834117011,85409,correct,correct,correct
+realdisp,native,label,label: lateral elevation of arms,rad/s,physics,14,rad/s,5.82080078125,,0.2991616208620548,38303,correct,abstain,review
+realdisp,native,label,label: reach heels backwards,rad/s,physics,15,rad/s,2.086075782775879,rad/s,0.7184992151196723,70516,correct,correct,correct
+realdisp,native,label,label: repetitive forward stretching,rad/s,physics,15,rad/s,1.9245630502700806,,0.27036248118090755,33535,correct,abstain,review
+realdisp,native,label,label: rotation on the knees,rad/s,physics,17,rad/s,2.680799961090088,,0.625081752805269,70922,correct,abstain,review
+realdisp,native,label,label: rowing,rad/s,physics,15,rad/s,2.703594923019409,rad/s,0.7180569402346584,155214,correct,correct,correct
+realdisp,native,label,label: running,rad/s,physics,16,rad/s,6.892722129821777,,0.5402660332045517,33565,correct,abstain,review
+realdisp,native,label,label: shoulders high-amplitude rotation,rad/s,physics,17,rad/s,7.9256062507629395,,0.3006833244862274,47450,correct,abstain,review
+realdisp,native,label,label: shoulders low-amplitude rotation,rad/s,physics,16,rad/s,2.7918219566345215,,0.2091713114825226,25580,correct,abstain,review
+realdisp,native,label,label: trunk twist (arms outstretched),rad/s,physics,16,rad/s,6.135136127471924,rad/s,0.6123838702388643,185477,correct,correct,correct
+realdisp,native,label,label: trunk twist (elbows bent),rad/s,physics,16,rad/s,5.138189315795898,rad/s,0.6197018909801989,197967,correct,correct,correct
+realdisp,native,label,label: upper trunk and lower body opposite twist,rad/s,physics,14,rad/s,6.689841270446777,rad/s,0.5656018634758191,40206,correct,correct,correct
+realdisp,native,label,label: waist bends (reach foot with opposite hand),rad/s,physics,15,rad/s,5.1632280349731445,rad/s,0.5229005058578023,104910,correct,correct,correct
+realdisp,native,label,label: waist bends forward,rad/s,physics,16,rad/s,3.760849952697754,rad/s,0.5417007580388127,105321,correct,correct,correct
+realdisp,native,label,label: waist rotation,rad/s,physics,16,rad/s,2.129817485809326,,0.754745910147457,135386,correct,abstain,review
+realdisp,native,label,label: walking,rad/s,physics,16,rad/s,3.44413423538208,,0.5224846518577918,310155,correct,abstain,review
+realdisp,flipped,all sessions,all sessions,deg/s,physics,400,deg/s,237.1867218017578,deg/s,31.09655754419702,1764353,correct,correct,correct
+realdisp,flipped,static activities,static activities,deg/s,physics,29,deg/s,308.5010986328125,deg/s,30.52497308243526,145116,correct,correct,correct
+realdisp,flipped,dynamic activities,dynamic activities,deg/s,physics,200,deg/s,280.87188720703125,deg/s,32.80883207379549,1185671,correct,correct,correct
+realdisp,flipped,label,label: arms inner rotation,deg/s,physics,16,deg/s,641.3125,deg/s,44.26827160949076,27607,correct,correct,correct
+realdisp,flipped,label,label: cycling,deg/s,physics,12,deg/s,204.47698974609375,deg/s,24.6131213209313,171186,correct,correct,correct
+realdisp,flipped,label,label: elliptical bike,deg/s,physics,12,deg/s,207.13238525390625,,34.21786288211216,85193,correct,abstain,review
+realdisp,flipped,label,label: frontal crossing of arms,deg/s,physics,15,deg/s,197.39279174804688,,12.90440528522548,61514,correct,abstain,review
+realdisp,flipped,label,label: frontal elevation of arms,deg/s,physics,15,deg/s,252.766357421875,,16.18389013304497,40423,correct,abstain,review
+realdisp,flipped,label,label: frontal hand claps,deg/s,physics,15,deg/s,335.7127990722656,deg/s,24.91887645110157,67727,correct,correct,correct
+realdisp,flipped,label,label: heels (alternating) to the backside,deg/s,physics,16,deg/s,529.67822265625,,61.88815439851337,2159,correct,abstain,review
+realdisp,flipped,label,label: jogging,deg/s,physics,16,deg/s,314.94171142578125,,32.2294147063173,39554,correct,abstain,review
+realdisp,flipped,label,label: jump front and back,deg/s,physics,16,deg/s,282.4346923828125,,36.17696534241627,989,correct,abstain,review
+realdisp,flipped,label,label: jump legs/arms open/closed,deg/s,physics,17,deg/s,492.3814392089844,deg/s,93.81043683474145,5339,correct,correct,correct
+realdisp,flipped,label,label: jump rope,deg/s,physics,16,deg/s,379.5904541015625,,32.067132853538354,208,correct,abstain,review
+realdisp,flipped,label,label: jump sideways,deg/s,physics,16,deg/s,267.38104248046875,,21.399409935767565,625,correct,abstain,review
+realdisp,flipped,label,label: jump up,deg/s,physics,16,deg/s,248.94386291503906,,,199,correct,abstain,review
+realdisp,flipped,label,label: knees (alternating) bending forward,deg/s,physics,16,deg/s,213.84222412109375,deg/s,27.493811404727854,77335,correct,correct,correct
+realdisp,flipped,label,label: knees (alternating) to the breast,deg/s,physics,16,deg/s,408.135498046875,,31.666949482743885,721,correct,abstain,review
+realdisp,flipped,label,label: knees bending (crouching),deg/s,physics,16,deg/s,160.24282836914062,deg/s,43.45901571669772,70407,correct,correct,correct
+realdisp,flipped,label,label: lateral bend,deg/s,physics,30,deg/s,104.14324188232422,deg/s,30.36834582578283,83781,correct,correct,correct
+realdisp,flipped,label,label: lateral bend with arm up,deg/s,physics,30,deg/s,173.82147216796875,deg/s,31.90368179184771,85409,correct,correct,correct
+realdisp,flipped,label,label: lateral elevation of arms,deg/s,physics,14,deg/s,333.50732421875,,17.14069854001407,38303,correct,abstain,review
+realdisp,flipped,label,label: reach heels backwards,deg/s,physics,15,deg/s,119.52334594726562,deg/s,41.1669726205789,70516,correct,correct,correct
+realdisp,flipped,label,label: repetitive forward stretching,deg/s,physics,15,deg/s,110.26934051513672,,15.49062940792671,33535,correct,abstain,review
+realdisp,flipped,label,label: rotation on the knees,deg/s,physics,17,deg/s,153.59852600097656,,35.81454660447983,70922,correct,abstain,review
+realdisp,flipped,label,label: rowing,deg/s,physics,15,deg/s,154.9045867919922,deg/s,41.14163230805844,155214,correct,correct,correct
+realdisp,flipped,label,label: running,deg/s,physics,16,deg/s,394.92388916015625,,30.954963995591424,33565,correct,abstain,review
+realdisp,flipped,label,label: shoulders high-amplitude rotation,deg/s,physics,17,deg/s,454.1037902832031,,17.227885681564697,47450,correct,abstain,review
+realdisp,flipped,label,label: shoulders low-amplitude rotation,deg/s,physics,16,deg/s,159.95962524414062,,11.984633478846428,25580,correct,abstain,review
+realdisp,flipped,label,label: trunk twist (arms outstretched),deg/s,physics,16,deg/s,351.51739501953125,deg/s,35.08701151744761,185477,correct,correct,correct
+realdisp,flipped,label,label: trunk twist (elbows bent),deg/s,physics,16,deg/s,294.3965759277344,deg/s,35.50630354924306,197967,correct,correct,correct
+realdisp,flipped,label,label: upper trunk and lower body opposite twist,deg/s,physics,14,deg/s,383.2996520996094,deg/s,32.406600062524205,40206,correct,correct,correct
+realdisp,flipped,label,label: waist bends (reach foot with opposite hand),deg/s,physics,15,deg/s,295.8311767578125,deg/s,29.959992305046,104910,correct,correct,correct
+realdisp,flipped,label,label: waist bends forward,deg/s,physics,16,deg/s,215.4808349609375,deg/s,31.037167440342856,105321,correct,correct,correct
+realdisp,flipped,label,label: waist rotation,deg/s,physics,16,deg/s,122.02955627441406,,43.24375572201768,135386,correct,abstain,review
+realdisp,flipped,label,label: walking,deg/s,physics,16,deg/s,197.3343505859375,,29.93616575381225,310155,correct,abstain,review
+mhealth,native,all sessions,all sessions,deg/s,documentation,126,rad/s,1.0349500179290771,,0.8235840085773034,169131,false,abstain,review
+mhealth,native,static activities,static activities,deg/s,documentation,30,rad/s,0.8745700120925903,,2.6218493927294637,1375,false,abstain,review
+mhealth,native,dynamic activities,dynamic activities,deg/s,documentation,66,rad/s,1.0613999366760254,,0.6445337087588642,97843,false,abstain,review
+mhealth,native,label,label: climbing stairs,deg/s,documentation,16,rad/s,1.0567922592163086,,0.9146480962072021,24794,false,abstain,review
+mhealth,native,label,label: cycling,deg/s,documentation,10,rad/s,1.0506000518798828,,0.715403042190007,41143,false,abstain,review
+mhealth,native,label,label: frontal elevation of arms,deg/s,documentation,10,rad/s,1.0806000232696533,,0.824292608684521,7784,false,abstain,review
+mhealth,native,label,label: jogging,deg/s,documentation,10,rad/s,1.093999981880188,,0.2644372774202045,12048,false,abstain,review
+mhealth,native,label,label: jump front and back,deg/s,documentation,10,rad/s,1.0490283966064453,,0.22241155465486465,255,false,abstain,review
+mhealth,native,label,label: knees bending (crouching),deg/s,documentation,10,rad/s,1.0258500576019287,,0.8608691904507878,34981,false,abstain,review
+mhealth,native,label,label: lying down,deg/s,documentation,10,rad/s,0.9548549652099609,,,166,false,abstain,review
+mhealth,native,label,label: running,deg/s,documentation,10,rad/s,1.0975000858306885,,0.19673406373717592,7149,false,abstain,review
+mhealth,native,label,label: sitting and relaxing,deg/s,documentation,10,rad/s,0.8503450155258179,,,126,false,abstain,review
+mhealth,native,label,label: standing still,deg/s,documentation,10,rad/s,0.9023799896240234,,2.6171335594075127,1083,false,abstain,review
+mhealth,native,label,label: waist bends forward,deg/s,documentation,10,rad/s,0.9866549968719482,,1.5643773113759059,27148,false,abstain,review
+mhealth,native,label,label: walking,deg/s,documentation,10,rad/s,1.021549940109253,,0.7107509163699726,12454,false,abstain,review
+mhealth,flipped,all sessions,all sessions,rad/s,documentation,126,rad/s,0.01806328445672989,,0.014374252815293365,169131,correct,abstain,review
+mhealth,flipped,static activities,static activities,rad/s,documentation,30,rad/s,0.015264126472175121,,0.045759903702871495,1375,correct,abstain,review
+mhealth,flipped,dynamic activities,dynamic activities,rad/s,documentation,66,rad/s,0.01852492429316044,,0.011249235282764948,97843,correct,abstain,review
+mhealth,flipped,label,label: climbing stairs,rad/s,documentation,16,rad/s,0.018444504588842392,,0.015963620583446265,24794,correct,abstain,review
+mhealth,flipped,label,label: cycling,rad/s,documentation,10,rad/s,0.018336430191993713,,0.0124861383947623,41143,correct,abstain,review
+mhealth,flipped,label,label: frontal elevation of arms,rad/s,documentation,10,rad/s,0.018860027194023132,,0.014386619859514421,7784,correct,abstain,review
+mhealth,flipped,label,label: jogging,rad/s,documentation,10,rad/s,0.01909390091896057,,0.004615301114299887,12048,correct,abstain,review
+mhealth,flipped,label,label: jump front and back,rad/s,documentation,10,rad/s,0.01830900087952614,,0.0038818138620120603,255,correct,abstain,review
+mhealth,flipped,label,label: knees bending (crouching),rad/s,documentation,10,rad/s,0.017904460430145264,,0.01502500189840549,34981,correct,abstain,review
+mhealth,flipped,label,label: lying down,rad/s,documentation,10,rad/s,0.01666536182165146,,,166,correct,abstain,review
+mhealth,flipped,label,label: running,rad/s,documentation,10,rad/s,0.01915498822927475,,0.0034336571970788455,7149,correct,abstain,review
+mhealth,flipped,label,label: sitting and relaxing,rad/s,documentation,10,rad/s,0.014841319993138313,,,126,correct,abstain,review
+mhealth,flipped,label,label: standing still,rad/s,documentation,10,rad/s,0.015749502927064896,,0.045677596425630185,1083,correct,abstain,review
+mhealth,flipped,label,label: waist bends forward,rad/s,documentation,10,rad/s,0.017220377922058105,,0.027303534660037536,27148,correct,abstain,review
+mhealth,flipped,label,label: walking,rad/s,documentation,10,rad/s,0.01782941073179245,,0.012404943597417426,12454,correct,abstain,review
+uschad,native,all sessions,all sessions,deg/s,documentation,400,deg/s,106.81089782714844,,13.544033932063222,284476,correct,abstain,review
+uschad,native,static activities,static activities,deg/s,documentation,350,rad/s,8.57691478729248,,18.051016402286532,97113,false,abstain,review
+uschad,native,dynamic activities,dynamic activities,deg/s,documentation,400,deg/s,136.75961303710938,,11.836498655150567,290423,correct,abstain,review
+uschad,native,label,label: elevator down,deg/s,documentation,70,rad/s,6.575160980224609,,11.700549617944413,6210,false,abstain,review
+uschad,native,label,label: elevator up,deg/s,documentation,70,rad/s,5.793807029724121,,12.480012127770589,4448,false,abstain,review
+uschad,native,label,label: jumping up,deg/s,documentation,70,deg/s,194.74874877929688,,8.23803867369029,5411,correct,abstain,review
+uschad,native,label,label: running forward,deg/s,documentation,70,deg/s,321.63653564453125,,13.899728477679126,10702,correct,abstain,review
+uschad,native,label,label: sitting,deg/s,documentation,70,rad/s,10.245870590209961,,20.253512213546006,23636,false,abstain,review
+uschad,native,label,label: sleeping,deg/s,documentation,70,rad/s,2.559512138366699,deg/s,25.716845337679427,14397,false,correct,correct
+uschad,native,label,label: standing,deg/s,documentation,70,deg/s,25.619361877441406,,16.516619582759873,48422,correct,abstain,review
+uschad,native,label,label: walking downstairs,deg/s,documentation,70,deg/s,129.15545654296875,,12.42493790589966,48340,correct,abstain,review
+uschad,native,label,label: walking forward,deg/s,documentation,70,deg/s,113.29940795898438,,10.41042372016857,80015,correct,abstain,review
+uschad,native,label,label: walking left,deg/s,documentation,70,deg/s,125.13523864746094,,11.560661173402025,67540,correct,abstain,review
+uschad,native,label,label: walking right,deg/s,documentation,70,deg/s,130.4235076904297,,9.822037637736877,73816,correct,abstain,review
+uschad,native,label,label: walking upstairs,deg/s,documentation,70,deg/s,106.40943145751953,,20.165567235089423,64092,correct,abstain,review
+uschad,flipped,all sessions,all sessions,rad/s,documentation,400,rad/s,1.8642017841339111,,0.23638798526075122,284476,correct,abstain,review
+uschad,flipped,static activities,static activities,rad/s,documentation,350,rad/s,0.14969541132450104,,0.31504966736017614,97113,correct,abstain,review
+uschad,flipped,dynamic activities,dynamic activities,rad/s,documentation,400,rad/s,2.3869056701660156,,0.2065858717716193,290423,correct,abstain,review
+uschad,flipped,label,label: elevator down,rad/s,documentation,70,rad/s,0.1147582083940506,,0.20421311443821918,6210,correct,abstain,review
+uschad,flipped,label,label: elevator up,rad/s,documentation,70,rad/s,0.10112100839614868,,0.21781729878103234,4448,correct,abstain,review
+uschad,flipped,label,label: jumping up,rad/s,documentation,70,rad/s,3.3990070819854736,,0.1437808980136248,5411,correct,abstain,review
+uschad,flipped,label,label: running forward,rad/s,documentation,70,rad/s,5.613616466522217,,0.2425960243307822,10702,correct,abstain,review
+uschad,flipped,label,label: sitting,rad/s,documentation,70,rad/s,0.17882418632507324,,0.3534904709399518,23636,correct,abstain,review
+uschad,flipped,label,label: sleeping,rad/s,documentation,70,rad/s,0.0446719154715538,rad/s,0.4488436203228966,14397,correct,correct,correct
+uschad,flipped,label,label: standing,rad/s,documentation,70,rad/s,0.44714221358299255,,0.2882693912288412,48422,correct,abstain,review
+uschad,flipped,label,label: walking downstairs,rad/s,documentation,70,rad/s,2.254188060760498,,0.21685607392577919,48340,correct,abstain,review
+uschad,flipped,label,label: walking forward,rad/s,documentation,70,rad/s,1.977447748184204,,0.1816961646264446,80015,correct,abstain,review
+uschad,flipped,label,label: walking left,rad/s,documentation,70,rad/s,2.1840219497680664,,0.20177159995729402,67540,correct,abstain,review
+uschad,flipped,label,label: walking right,rad/s,documentation,70,rad/s,2.2763195037841797,,0.1714268932051065,73816,correct,abstain,review
+uschad,flipped,label,label: walking upstairs,rad/s,documentation,70,rad/s,1.8571949005126953,,0.3519555367821642,64092,correct,abstain,review
+motionsense,native,all sessions,all sessions,rad/s,physics,360,rad/s,3.229219913482666,rad/s,0.5196466433700155,163455,correct,correct,correct
+motionsense,native,static activities,static activities,rad/s,physics,96,rad/s,0.266244113445282,,0.25124222247589517,47652,correct,abstain,review
+motionsense,native,dynamic activities,dynamic activities,rad/s,physics,264,rad/s,3.771782398223877,,0.6519489661123326,115803,correct,abstain,review
+motionsense,native,label,label: jogging,rad/s,physics,48,rad/s,6.628647327423096,,0.526211763680914,4307,correct,abstain,review
+motionsense,native,label,label: sitting,rad/s,physics,48,rad/s,0.13933750987052917,,0.2926355675335465,9818,correct,abstain,review
+motionsense,native,label,label: standing,rad/s,physics,48,rad/s,0.38098400831222534,,0.2404562963684278,37834,correct,abstain,review
+motionsense,native,label,label: walking,rad/s,physics,72,rad/s,3.634725570678711,,0.6369228693235344,46353,correct,abstain,review
+motionsense,native,label,label: walking downstairs,rad/s,physics,72,rad/s,3.4992661476135254,,0.5013002312500472,23041,correct,abstain,review
+motionsense,native,label,label: walking upstairs,rad/s,physics,72,rad/s,3.592148780822754,,0.779686463878517,42102,correct,abstain,review
+motionsense,flipped,all sessions,all sessions,deg/s,physics,360,deg/s,185.02066040039062,deg/s,29.77355985718557,163455,correct,correct,correct
+motionsense,flipped,static activities,static activities,deg/s,physics,96,rad/s,15.254664421081543,,14.395119108240749,47652,false,abstain,review
+motionsense,flipped,dynamic activities,dynamic activities,deg/s,physics,264,deg/s,216.10720825195312,,37.35392455623234,115803,correct,abstain,review
+motionsense,flipped,label,label: jogging,deg/s,physics,48,deg/s,379.79351806640625,,30.14971309334519,4307,correct,abstain,review
+motionsense,flipped,label,label: sitting,deg/s,physics,48,rad/s,7.983450889587402,,16.766783130994867,9818,false,abstain,review
+motionsense,flipped,label,label: standing,deg/s,physics,48,deg/s,21.828777313232422,,13.777131022755864,37834,correct,abstain,review
+motionsense,flipped,label,label: walking,deg/s,physics,72,deg/s,208.25442504882812,,36.492992744670616,46353,correct,abstain,review
+motionsense,flipped,label,label: walking downstairs,deg/s,physics,72,deg/s,200.49319458007812,,28.72238818282748,23041,correct,abstain,review
+motionsense,flipped,label,label: walking upstairs,deg/s,physics,72,deg/s,205.81497192382812,,44.672744209551155,42102,correct,abstain,review

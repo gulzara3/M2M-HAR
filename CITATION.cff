@@ -1,21 +1,13 @@
 cff-version: 1.2.0
 message: "If you use this software, the gold records or the results, please cite it as below."
-title: "M2M-HAR: Metadata-to-Model — signal-verified knowledge extraction from dataset documentation for cross-dataset human activity recognition"
-version: 1.0.0
-date-released: 2026-10-25
+title: "M2M-HAR: Metadata-to-Model — code, gold records and results for: What Is Harmonisation Metadata Worth? From Documentation to Model via Signal-Verified LLM Extraction for Cross-Dataset Human Activity Recognition"
+version: 1.1.0
+date-released: 2026-12-20
+repository-code: "https://github.com/gulzara3/M2M-HAR"
 license: MIT
 authors:
   - family-names: Alam
     given-names: Gulzar
-    affiliation: "School of Computing, Ulster University"
-  - family-names: McChesney
-    given-names: Ian
-    affiliation: "School of Computing, Ulster University"
-  - family-names: Nicholl
-    given-names: Peter
-    affiliation: "School of Computing, Ulster University"
-  - family-names: Rafferty
-    given-names: Joseph
     affiliation: "School of Computing, Ulster University"
 keywords:
   - human activity recognition
@@ -25,7 +17,7 @@ keywords:
   - cross-dataset generalisation
 preferred-citation:
   type: unpublished
-  title: "Signal-verified knowledge extraction from dataset documentation: Measuring what harmonisation metadata is worth for cross-dataset human activity recognition"
+  title: "What Is Harmonisation Metadata Worth? From Documentation to Model via Signal-Verified LLM Extraction for Cross-Dataset Human Activity Recognition"
   authors:
     - family-names: Alam
       given-names: Gulzar
@@ -36,4 +28,4 @@ preferred-citation:
     - family-names: Rafferty
       given-names: Joseph
   year: 2026
-  notes: "Manuscript under review"
+  notes: "Manuscript under revision at Knowledge-Based Systems (KNOSYS-D-26-28149)"

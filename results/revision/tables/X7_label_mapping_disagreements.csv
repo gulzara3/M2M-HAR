@@ -1,0 +1,59 @@
+dataset,split,raw_label,gold,embedding,llm_constrained,wordnet,embedding_margin
+hapt,train,laying,lying,sleeping,lying,other,0.005102634429931641
+hapt,train,lie to sit,transition,sitting,lying,other,0.042805373668670654
+hapt,train,lie to stand,transition,standing,lying,other,0.10103106498718262
+hapt,train,sit to lie,transition,sitting,sitting,other,0.0330849289894104
+hapt,train,sit to stand,transition,sitting,sitting,other,0.025876998901367188
+hapt,train,stand to lie,transition,lying,standing,other,0.04709690809249878
+hapt,train,stand to sit,transition,sitting,standing,other,0.03635174036026001
+hapt,train,walking downstairs,descending stairs,descending stairs,descending stairs,walking,0.042385101318359375
+hapt,train,walking upstairs,ascending stairs,ascending stairs,ascending stairs,walking,0.03854632377624512
+wisdm19,train,dribbling (basketball),playing sport,playing sport,other,other,0.14321225881576538
+wisdm19,train,kicking (soccer ball),playing sport,playing sport,other,other,0.16496509313583374
+wisdm19,train,playing catch with tennis ball,playing sport,playing sport,other,playing sport,0.18554186820983887
+wisdm19,train,typing,writing/typing,writing/typing,other,other,0.36346274614334106
+wisdm19,train,writing,writing/typing,writing/typing,writing/typing,other,0.3341197371482849
+dsads,train,exercising on cross trainer,exercise (lower body),jogging,exercise (upper body),computer work,0.04313364624977112
+dsads,train,exercising on stepper,exercise (lower body),walking,exercise (lower body),computer work,0.0055204033851623535
+dsads,train,lying on back,lying,sitting,lying,lying,0.15898361802101135
+dsads,train,lying on right side,lying,sitting,lying,lying,0.15025320649147034
+dsads,train,moving around in elevator,elevator,elevator,transition,elevator,0.13996201753616333
+dsads,train,running on treadmill (8 km/h),running,jogging,running,running,0.08098334074020386
+dsads,train,standing in elevator still,elevator,elevator,standing,standing,0.11655005812644958
+dsads,train,"walking on treadmill (flat, 4 km/h)",walking,jogging,walking,walking,0.018062710762023926
+realdisp,train,arms inner rotation,exercise (upper body),exercise (upper body),other,other,0.04641300439834595
+realdisp,train,elliptical bike,cycling,cycling,exercise (upper body),other,0.18101716041564941
+realdisp,train,frontal crossing of arms,exercise (upper body),exercise (upper body),other,other,0.08761510252952576
+realdisp,train,frontal elevation of arms,exercise (upper body),exercise (upper body),other,other,0.12601524591445923
+realdisp,train,frontal hand claps,exercise (upper body),clapping,other,other,0.32346493005752563
+realdisp,train,heels (alternating) to the backside,exercise (lower body),jogging,other,other,0.0007808506488800049
+realdisp,train,jump front and back,jumping,jumping,other,jumping,0.157700777053833
+realdisp,train,jump legs/arms open/closed,jumping,jumping,other,jumping,0.11481767892837524
+realdisp,train,jump rope,rope jumping,rope jumping,other,rope jumping,0.23205870389938354
+realdisp,train,jump sideways,jumping,jumping,other,jumping,0.10346245765686035
+realdisp,train,jump up,jumping,jumping,other,jumping,0.17185354232788086
+realdisp,train,knees (alternating) bending forward,exercise (lower body),exercise (lower body),other,other,0.056334108114242554
+realdisp,train,knees (alternating) to the breast,exercise (lower body),exercise (lower body),other,other,0.06738054752349854
+realdisp,train,knees bending (crouching),exercise (lower body),exercise (lower body),other,other,0.04724550247192383
+realdisp,train,lateral bend,exercise (upper body),rope jumping,other,other,0.0018242746591567993
+realdisp,train,lateral bend with arm up,exercise (upper body),exercise (upper body),other,other,0.041873157024383545
+realdisp,train,lateral elevation of arms,exercise (upper body),exercise (upper body),other,other,0.000737607479095459
+realdisp,train,reach heels backwards,exercise (lower body),jumping,other,other,0.03062531352043152
+realdisp,train,repetitive forward stretching,exercise (upper body),exercise (upper body),other,other,0.014007866382598877
+realdisp,train,rotation on the knees,exercise (lower body),exercise (lower body),other,other,0.059197455644607544
+realdisp,train,shoulders high-amplitude rotation,exercise (upper body),exercise (upper body),other,other,0.10780662298202515
+realdisp,train,shoulders low-amplitude rotation,exercise (upper body),exercise (upper body),other,other,0.03891634941101074
+realdisp,train,trunk twist (arms outstretched),exercise (upper body),rope jumping,other,other,0.04635554552078247
+realdisp,train,trunk twist (elbows bent),exercise (upper body),exercise (upper body),other,other,0.00561639666557312
+realdisp,train,upper trunk and lower body opposite twist,exercise (upper body),exercise (lower body),other,other,0.030347764492034912
+realdisp,train,waist bends (reach foot with opposite hand),exercise (upper body),exercise (lower body),other,other,0.10567870736122131
+realdisp,train,waist bends forward,exercise (upper body),exercise (lower body),other,other,0.04537832736968994
+realdisp,train,waist rotation,exercise (upper body),exercise (lower body),other,other,0.01659214496612549
+mhealth,held-out,frontal elevation of arms,exercise (upper body),exercise (upper body),exercise (upper body),other,0.12601524591445923
+mhealth,held-out,knees bending (crouching),exercise (lower body),exercise (lower body),transition,other,0.04724550247192383
+mhealth,held-out,lying down,lying,sitting,lying,lying,0.1243409514427185
+mhealth,held-out,waist bends forward,exercise (upper body),exercise (lower body),transition,other,0.04537832736968994
+uschad,held-out,walking downstairs,descending stairs,descending stairs,descending stairs,walking,0.042385101318359375
+uschad,held-out,walking upstairs,ascending stairs,ascending stairs,ascending stairs,walking,0.03854632377624512
+motionsense,held-out,walking downstairs,descending stairs,descending stairs,descending stairs,walking,0.042385101318359375
+motionsense,held-out,walking upstairs,ascending stairs,ascending stairs,ascending stairs,walking,0.03854632377624512

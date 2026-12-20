@@ -60,3 +60,37 @@ and timestamps of every run are in `results/notebook_outputs/runs/manifest.jsonl
 - **Auto-generated summary.** `results/notebook_outputs/results/RESULTS.md` and `summary.json` are written automatically by the notebook. Their "verification gain" includes layout fields, and their "recovery" ratios are not used in the paper. The paper's numbers come from `results/paper_analysis/stats.json` (see `results/README.md`).
 - **Statistical dependence.** The 12 pairs come from only four held-out datasets. Treat p-values as approximate; per-dataset effects are reported throughout.
 - **Gold records.** One annotator wrote them, and no inter-annotator agreement is available. To compute Cohen's κ, add a second annotator's records with the same schema.
+
+
+## 6. Revision (v1.1.0)
+
+| Level | What you reproduce | Command |
+|---|---|---|
+| **A. Analysis** | X1, X4 and X14 headline statistics from the per-row tables | `make revision` (or `python analysis/revision_stats.py`) |
+| **B. Experiment** | All revision tables | `notebooks/M2M_Revision_v9.ipynb`, `MODE = "FULL"`, same `WORK_DIR` as the study notebook |
+
+**Run inventory.** Tier 1 (E3 with checkpoints, X3, X4, X7) and tier 2 (X5, X8): 57 training runs; inference-only
+experiments (X1, X2, X9) reuse their checkpoints. Tier 3 (X14): 18 runs, two conditions on nine outer folds, seed 0.
+`results/revision/tables/STATUS.csv` lists the counts and `results/revision/manifest.jsonl` the order and time of every
+stage. Training took 4.6–10.7 min per run (median 6.1) on the Colab GPU used; verification took 0.06–0.57 s per
+dataset (`X12_time_per_dataset.csv`).
+
+**Pre-registration.** Section 11 of the notebook writes `prereg.json` (margin, conditions, seed, test) and refuses to
+start tier 3 if any outer-fold run exists. Do not edit or delete it; `tests/test_revision.py` checks that it
+precedes every outer-fold run.
+
+**Checkpoints.** The notebook saves `*.pt` checkpoints to `WORK_DIR`; they are not released (size). Per-interval
+predictions of every evaluated run are released in `results/revision/evals/` (`pred`, `meta`), and the common
+labelled intervals in `results/revision/common_intervals/`, so every accuracy and recall can be recomputed without
+a GPU.
+
+**Fixes in the revision code (not applied to the submitted export `scripts/m2m_pipeline.py`).**
+- Defect generators are seeded with `zlib.crc32` instead of Python's salted `hash()`, so injected placement and
+  axis defects are reproducible across sessions.
+- Session sampling rates are rounded to 1 Hz before the consistency check (was 10 Hz).
+- HARTH's window cap is applied once, independent of the seed, through the common labelled intervals.
+- Probe sampling limits are stated: ≤ 400 sessions; accelerometer ≤ 2,000 samples per session.
+
+**Second annotation.** `data/annotator2_template/` holds the blank pack. Fill it independently of the gold records,
+copy the files to `WORK_DIR/annotator2/` and re-run notebook cell 8.6 only; the agreement tables are then written to
+`revision/tables/X13_*`.

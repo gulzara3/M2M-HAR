@@ -1,0 +1,54 @@
+{
+  "mhealth": {
+    "zeroshot_acc": 0.29471624266144814,
+    "zeroshot_f1": 0.278237011916696,
+    "zeroshot_acc_lo": NaN,
+    "zeroshot_acc_hi": NaN,
+    "zeroshot_f1_lo": NaN,
+    "zeroshot_f1_hi": NaN,
+    "n_windows": 2555,
+    "fewshot1_acc": 0.7206637692611616,
+    "fewshot1_f1": 0.7189291574967545,
+    "fewshot10_acc": 0.8934782608695652,
+    "fewshot10_f1": 0.8968219943146876
+  },
+  "uschad": {
+    "zeroshot_acc": 0.18325278627083538,
+    "zeroshot_f1": 0.14679570552309143,
+    "zeroshot_acc_lo": NaN,
+    "zeroshot_acc_hi": NaN,
+    "zeroshot_f1_lo": NaN,
+    "zeroshot_f1_hi": NaN,
+    "n_windows": 10139,
+    "fewshot1_acc": 0.5477732390156421,
+    "fewshot1_f1": 0.41863053217548135,
+    "fewshot10_acc": 0.6869384177076485,
+    "fewshot10_f1": 0.6316521785988419
+  },
+  "harth": {
+    "zeroshot_acc": 0.4114645858343337,
+    "zeroshot_f1": 0.2722451165746318,
+    "zeroshot_acc_lo": NaN,
+    "zeroshot_acc_hi": NaN,
+    "zeroshot_f1_lo": NaN,
+    "zeroshot_f1_hi": NaN,
+    "n_windows": 19992,
+    "fewshot1_acc": 0.8549047354323546,
+    "fewshot1_f1": 0.38365351956549004,
+    "fewshot10_acc": 0.9275233437083148,
+    "fewshot10_f1": 0.514096977901578
+  },
+  "motionsense": {
+    "zeroshot_acc": 0.7513237343241987,
+    "zeroshot_f1": 0.6454979623903142,
+    "zeroshot_acc_lo": NaN,
+    "zeroshot_acc_hi": NaN,
+    "zeroshot_f1_lo": NaN,
+    "zeroshot_f1_hi": NaN,
+    "n_windows": 10765,
+    "fewshot1_acc": 0.8337399136798649,
+    "fewshot1_f1": 0.732548738694112,
+    "fewshot10_acc": 0.896996594075756,
+    "fewshot10_f1": 0.8625981900136456
+  }
+}

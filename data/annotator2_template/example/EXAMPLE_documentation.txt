@@ -1,0 +1,34 @@
+WORKED EXAMPLE: documentation of two FICTIONAL datasets
+(These datasets do not exist. They are not part of the study. They only show how to fill the files.)
+
+=====================================================================
+EXAMPLE-A  "WalkLab-12"  (fictional)
+=====================================================================
+[Repository page]
+WalkLab-12 contains inertial recordings of twelve healthy volunteers (7 female, 5 male). Each volunteer
+wore two Shimmer3 units, one on the right wrist and one on the left ankle. Every unit recorded a tri-axial
+accelerometer (range +/-8 g) and a tri-axial gyroscope. All signals were sampled at 52 Hz.
+
+[README.txt, section 3 "File format"]
+Columns 2-4: acceleration x, y, z in m/s2. Columns 5-7: angular velocity x, y, z in degrees per second.
+Column 8: activity code.
+
+[Dataset paper, section 2.1]
+Recordings took place in the gait laboratory of the institute. Participants followed a scripted sequence
+of activities announced by the experimenter.
+
+Activity codes: walking_slow, walking_fast, sit_to_stand, stairs_up, push_ups, lying_supine
+
+=====================================================================
+EXAMPLE-B  "PocketMove"  (fictional)
+=====================================================================
+[Repository page]
+PocketMove was collected with the accelerometer of Android smartphones (various models) carried in the
+front trouser pocket. 30 users installed the app and labelled their own activities during their normal day,
+at home and outdoors. The app requested sensor data at approximately 100 Hz. The sensor range is +/-2g.
+
+[README.md]
+Each line holds: user id, timestamp (ms), x, y, z, label.
+(The README does not say in which unit x, y and z are stored.)
+
+Labels: Jogging, Bike, Still, Car, Brushing teeth, Vacuuming

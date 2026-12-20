@@ -1,0 +1,238 @@
+dataset,probe,stress,detail,reference,decided,value,outcome
+hapt,accelerometer unit,native,native,g,g,1.0119311251160172,correct
+hapt,accelerometer unit,converted to g,converted to g,g,g,1.0119311251160172,correct
+hapt,accelerometer unit,converted to m/s^2,converted to m/s^2,m/s^2,m/s^2,9.92704487807221,correct
+hapt,accelerometer unit,converted to milli-g,converted to milli-g,milli-g,milli-g,1011.9311301125421,correct
+hapt,accelerometer unit,gravity removed (high-pass),gravity removed (high-pass),g,,0.18129097608228523,abstain
+hapt,accelerometer unit,rest periods removed,rest periods removed,g,g,1.0012586401267485,correct
+hapt,accelerometer unit,dynamic activities only,dynamic activities only,g,g,1.0031211020258384,correct
+hapt,accelerometer unit,wrong channel grouping,wrong channel grouping (gyroscope axis inside the accelerometer triad),g,g,1.0202682206263909,correct
+hapt,accelerometer unit,single activity,label: laying,g,g,1.0066961285577145,correct
+hapt,accelerometer unit,single activity,label: lie to sit,g,g,1.0092885583639144,correct
+hapt,accelerometer unit,single activity,label: lie to stand,g,g,1.0055725375811257,correct
+hapt,accelerometer unit,single activity,label: sit to lie,g,g,1.0200966596603394,correct
+hapt,accelerometer unit,single activity,label: sit to stand,g,g,1.0225344955921174,correct
+hapt,accelerometer unit,single activity,label: sitting,g,g,1.0239958948955574,correct
+hapt,accelerometer unit,single activity,label: stand to lie,g,g,1.0087292402982713,correct
+hapt,accelerometer unit,single activity,label: stand to sit,g,g,1.026880759000778,correct
+hapt,accelerometer unit,single activity,label: standing,g,g,1.0330141996454758,correct
+hapt,accelerometer unit,single activity,label: walking,g,g,1.0202688769860702,correct
+hapt,accelerometer unit,single activity,label: walking downstairs,g,g,0.9634192734956741,correct
+hapt,accelerometer unit,single activity,label: walking upstairs,g,g,0.9940025293164783,correct
+pamap2,accelerometer unit,native,native,m/s^2,m/s^2,9.839622888565064,correct
+pamap2,accelerometer unit,converted to g,converted to g,g,g,1.0030196923017503,correct
+pamap2,accelerometer unit,converted to m/s^2,converted to m/s^2,m/s^2,m/s^2,9.839622888565064,correct
+pamap2,accelerometer unit,converted to milli-g,converted to milli-g,milli-g,milli-g,1003.0196588134766,correct
+pamap2,accelerometer unit,gravity removed (high-pass),gravity removed (high-pass),m/s^2,,0.16005343560129404,abstain
+pamap2,accelerometer unit,rest periods removed,rest periods removed,m/s^2,m/s^2,10.00678807258606,correct
+pamap2,accelerometer unit,dynamic activities only,dynamic activities only,m/s^2,m/s^2,9.848278541564941,correct
+pamap2,accelerometer unit,wrong channel grouping,wrong channel grouping (gyroscope axis inside the accelerometer triad),m/s^2,m/s^2,8.832736082077027,correct
+pamap2,accelerometer unit,single activity,label: Nordic walking,m/s^2,m/s^2,9.859213981628418,correct
+pamap2,accelerometer unit,single activity,label: ascending stairs,m/s^2,m/s^2,9.84507601261139,correct
+pamap2,accelerometer unit,single activity,label: cycling,m/s^2,m/s^2,9.833517093658447,correct
+pamap2,accelerometer unit,single activity,label: descending stairs,m/s^2,m/s^2,9.839622888565064,correct
+pamap2,accelerometer unit,single activity,label: ironing,m/s^2,m/s^2,9.831917643547058,correct
+pamap2,accelerometer unit,single activity,label: lying,m/s^2,m/s^2,9.801095156669618,correct
+pamap2,accelerometer unit,single activity,label: rope jumping,m/s^2,m/s^2,9.902918704350789,correct
+pamap2,accelerometer unit,single activity,label: running,m/s^2,m/s^2,9.851667485237122,correct
+pamap2,accelerometer unit,single activity,label: sitting,m/s^2,m/s^2,9.802908730506896,correct
+pamap2,accelerometer unit,single activity,label: standing,m/s^2,m/s^2,9.809113874435425,correct
+pamap2,accelerometer unit,single activity,label: vacuum cleaning,m/s^2,m/s^2,9.85783706188202,correct
+pamap2,accelerometer unit,single activity,label: walking,m/s^2,m/s^2,9.831074714660645,correct
+wisdm19,accelerometer unit,native,native,m/s^2,m/s^2,9.784204449653625,correct
+wisdm19,accelerometer unit,converted to g,converted to g,g,g,0.9973705139756204,correct
+wisdm19,accelerometer unit,converted to m/s^2,converted to m/s^2,m/s^2,m/s^2,9.784204449653625,correct
+wisdm19,accelerometer unit,converted to milli-g,converted to milli-g,milli-g,milli-g,997.3704772949219,correct
+wisdm19,accelerometer unit,gravity removed (high-pass),gravity removed (high-pass),m/s^2,,0.08134361514821647,abstain
+wisdm19,accelerometer unit,rest periods removed,rest periods removed,m/s^2,m/s^2,9.76646586894989,correct
+wisdm19,accelerometer unit,dynamic activities only,dynamic activities only,m/s^2,m/s^2,10.032746571302415,correct
+wisdm19,accelerometer unit,wrong channel grouping,wrong channel grouping (duplicated axis),m/s^2,m/s^2,8.901092176437377,correct
+wisdm19,accelerometer unit,single activity,label: brushing teeth,m/s^2,m/s^2,9.799671878814697,correct
+wisdm19,accelerometer unit,single activity,label: clapping,m/s^2,m/s^2,9.755927171707153,correct
+wisdm19,accelerometer unit,single activity,label: dribbling (basketball),m/s^2,m/s^2,9.83166217803955,correct
+wisdm19,accelerometer unit,single activity,label: drinking from cup,m/s^2,m/s^2,9.75473032951355,correct
+wisdm19,accelerometer unit,single activity,label: eating chips,m/s^2,m/s^2,9.7021621799469,correct
+wisdm19,accelerometer unit,single activity,label: eating pasta,m/s^2,m/s^2,9.798249893188476,correct
+wisdm19,accelerometer unit,single activity,label: eating sandwich,m/s^2,m/s^2,9.728210020065308,correct
+wisdm19,accelerometer unit,single activity,label: eating soup,m/s^2,m/s^2,9.796180381774903,correct
+wisdm19,accelerometer unit,single activity,label: folding clothes,m/s^2,m/s^2,9.739537773132325,correct
+wisdm19,accelerometer unit,single activity,label: jogging,m/s^2,m/s^2,11.565716376304627,correct
+wisdm19,accelerometer unit,single activity,label: kicking (soccer ball),m/s^2,m/s^2,9.961073560714722,correct
+wisdm19,accelerometer unit,single activity,label: playing catch with tennis ball,m/s^2,m/s^2,9.790756521224976,correct
+wisdm19,accelerometer unit,single activity,label: sitting,m/s^2,m/s^2,9.756957883834838,correct
+wisdm19,accelerometer unit,single activity,label: stairs,m/s^2,m/s^2,9.909724121093749,correct
+wisdm19,accelerometer unit,single activity,label: standing,m/s^2,m/s^2,9.769443778991699,correct
+wisdm19,accelerometer unit,single activity,label: typing,m/s^2,m/s^2,9.782863702774048,correct
+wisdm19,accelerometer unit,single activity,label: walking,m/s^2,m/s^2,10.307395732402801,correct
+wisdm19,accelerometer unit,single activity,label: writing,m/s^2,m/s^2,9.699466524124146,correct
+dsads,accelerometer unit,native,native,m/s^2,m/s^2,9.850364038944244,correct
+dsads,accelerometer unit,converted to g,converted to g,g,g,1.0041146141290664,correct
+dsads,accelerometer unit,converted to m/s^2,converted to m/s^2,m/s^2,m/s^2,9.850364038944244,correct
+dsads,accelerometer unit,converted to milli-g,converted to milli-g,milli-g,milli-g,1004.1145767211914,correct
+dsads,accelerometer unit,gravity removed (high-pass),gravity removed (high-pass),m/s^2,,1.7706531050801277,abstain
+dsads,accelerometer unit,rest periods removed,rest periods removed,m/s^2,m/s^2,9.825932884216307,correct
+dsads,accelerometer unit,dynamic activities only,dynamic activities only,m/s^2,m/s^2,9.992881262302399,correct
+dsads,accelerometer unit,wrong channel grouping,wrong channel grouping (gyroscope axis inside the accelerometer triad),m/s^2,m/s^2,9.614961709976196,correct
+dsads,accelerometer unit,single activity,label: ascending stairs,m/s^2,m/s^2,9.898525621891022,correct
+dsads,accelerometer unit,single activity,label: cycling on exercise bike (horizontal),m/s^2,m/s^2,9.82915105819702,correct
+dsads,accelerometer unit,single activity,label: cycling on exercise bike (vertical),m/s^2,m/s^2,9.842786970138551,correct
+dsads,accelerometer unit,single activity,label: descending stairs,m/s^2,m/s^2,9.892187020778657,correct
+dsads,accelerometer unit,single activity,label: exercising on cross trainer,m/s^2,m/s^2,10.139441654682159,correct
+dsads,accelerometer unit,single activity,label: exercising on stepper,m/s^2,m/s^2,9.849273929595947,correct
+dsads,accelerometer unit,single activity,label: jumping,m/s^2,m/s^2,11.356341522336006,correct
+dsads,accelerometer unit,single activity,label: lying on back,m/s^2,m/s^2,9.819088139533996,correct
+dsads,accelerometer unit,single activity,label: lying on right side,m/s^2,m/s^2,9.805586204528808,correct
+dsads,accelerometer unit,single activity,label: moving around in elevator,m/s^2,m/s^2,9.8063707447052,correct
+dsads,accelerometer unit,single activity,label: playing basketball,m/s^2,m/s^2,10.030202112197877,correct
+dsads,accelerometer unit,single activity,label: rowing,m/s^2,m/s^2,9.873606731891632,correct
+dsads,accelerometer unit,single activity,label: running on treadmill (8 km/h),m/s^2,,14.982225686311722,abstain
+dsads,accelerometer unit,single activity,label: sitting,m/s^2,m/s^2,9.805412030220031,correct
+dsads,accelerometer unit,single activity,label: standing,m/s^2,m/s^2,9.799415926933289,correct
+dsads,accelerometer unit,single activity,label: standing in elevator still,m/s^2,m/s^2,9.799362049102783,correct
+dsads,accelerometer unit,single activity,label: walking in parking lot,m/s^2,m/s^2,10.00772408246994,correct
+dsads,accelerometer unit,single activity,label: walking on treadmill (15 deg incline),m/s^2,m/s^2,10.030932638645172,correct
+dsads,accelerometer unit,single activity,"label: walking on treadmill (flat, 4 km/h)",m/s^2,m/s^2,10.0569895362854,correct
+realdisp,accelerometer unit,native,native,m/s^2,m/s^2,10.050263236236802,correct
+realdisp,accelerometer unit,converted to g,converted to g,g,g,1.0244916940160902,correct
+realdisp,accelerometer unit,converted to m/s^2,converted to m/s^2,m/s^2,m/s^2,10.050263236236802,correct
+realdisp,accelerometer unit,converted to milli-g,converted to milli-g,milli-g,milli-g,1024.4916529716033,correct
+realdisp,accelerometer unit,gravity removed (high-pass),gravity removed (high-pass),m/s^2,,3.8904804540106803,abstain
+realdisp,accelerometer unit,rest periods removed,rest periods removed,m/s^2,m/s^2,9.862773446930458,correct
+realdisp,accelerometer unit,dynamic activities only,dynamic activities only,m/s^2,m/s^2,11.090621215428701,correct
+realdisp,accelerometer unit,wrong channel grouping,wrong channel grouping (gyroscope axis inside the accelerometer triad),m/s^2,m/s^2,9.757020778866439,correct
+realdisp,accelerometer unit,single activity,label: arms inner rotation,m/s^2,m/s^2,9.81434740412849,correct
+realdisp,accelerometer unit,single activity,label: cycling,m/s^2,m/s^2,9.882796392440795,correct
+realdisp,accelerometer unit,single activity,label: elliptical bike,m/s^2,m/s^2,10.375063083171845,correct
+realdisp,accelerometer unit,single activity,label: frontal crossing of arms,m/s^2,m/s^2,9.829517862071162,correct
+realdisp,accelerometer unit,single activity,label: frontal elevation of arms,m/s^2,m/s^2,9.815331731523786,correct
+realdisp,accelerometer unit,single activity,label: frontal hand claps,m/s^2,m/s^2,9.861757495186545,correct
+realdisp,accelerometer unit,single activity,label: heels (alternating) to the backside,m/s^2,m/s^2,12.211333841085434,correct
+realdisp,accelerometer unit,single activity,label: jogging,m/s^2,m/s^2,12.141009969711305,correct
+realdisp,accelerometer unit,single activity,label: jump front and back,m/s^2,m/s^2,12.57820455233256,correct
+realdisp,accelerometer unit,single activity,label: jump legs/arms open/closed,m/s^2,m/s^2,13.408934560476565,correct
+realdisp,accelerometer unit,single activity,label: jump rope,m/s^2,m/s^2,12.836150391543352,correct
+realdisp,accelerometer unit,single activity,label: jump sideways,m/s^2,m/s^2,12.500629029243838,correct
+realdisp,accelerometer unit,single activity,label: jump up,m/s^2,m/s^2,10.7607566520743,correct
+realdisp,accelerometer unit,single activity,label: knees (alternating) bending forward,m/s^2,m/s^2,10.167886167764664,correct
+realdisp,accelerometer unit,single activity,label: knees (alternating) to the breast,m/s^2,m/s^2,12.52154072953595,correct
+realdisp,accelerometer unit,single activity,label: knees bending (crouching),m/s^2,m/s^2,9.740731711003614,correct
+realdisp,accelerometer unit,single activity,label: lateral bend,m/s^2,m/s^2,9.781653199498194,correct
+realdisp,accelerometer unit,single activity,label: lateral bend with arm up,m/s^2,m/s^2,9.834010634561432,correct
+realdisp,accelerometer unit,single activity,label: lateral elevation of arms,m/s^2,m/s^2,9.80741082491912,correct
+realdisp,accelerometer unit,single activity,label: reach heels backwards,m/s^2,m/s^2,9.845832992018314,correct
+realdisp,accelerometer unit,single activity,label: repetitive forward stretching,m/s^2,m/s^2,9.797059988364195,correct
+realdisp,accelerometer unit,single activity,label: rotation on the knees,m/s^2,m/s^2,10.171176528930664,correct
+realdisp,accelerometer unit,single activity,label: rowing,m/s^2,m/s^2,9.936096429824829,correct
+realdisp,accelerometer unit,single activity,label: running,m/s^2,,15.458040680885315,abstain
+realdisp,accelerometer unit,single activity,label: shoulders high-amplitude rotation,m/s^2,m/s^2,9.83591780943029,correct
+realdisp,accelerometer unit,single activity,label: shoulders low-amplitude rotation,m/s^2,m/s^2,9.822034820333704,correct
+realdisp,accelerometer unit,single activity,label: trunk twist (arms outstretched),m/s^2,m/s^2,9.945396486834476,correct
+realdisp,accelerometer unit,single activity,label: trunk twist (elbows bent),m/s^2,m/s^2,10.134132128942316,correct
+realdisp,accelerometer unit,single activity,label: upper trunk and lower body opposite twist,m/s^2,m/s^2,10.447545296204957,correct
+realdisp,accelerometer unit,single activity,label: waist bends (reach foot with opposite hand),m/s^2,m/s^2,9.882942096296564,correct
+realdisp,accelerometer unit,single activity,label: waist bends forward,m/s^2,m/s^2,9.833354991411989,correct
+realdisp,accelerometer unit,single activity,label: waist rotation,m/s^2,m/s^2,9.928650944644009,correct
+realdisp,accelerometer unit,single activity,label: walking,m/s^2,m/s^2,10.010760979652403,correct
+mhealth,accelerometer unit,native,native,m/s^2,m/s^2,9.83732889175415,correct
+mhealth,accelerometer unit,converted to g,converted to g,g,g,1.0027858468890192,correct
+mhealth,accelerometer unit,converted to m/s^2,converted to m/s^2,m/s^2,m/s^2,9.83732889175415,correct
+mhealth,accelerometer unit,converted to milli-g,converted to milli-g,milli-g,milli-g,1002.7858117675781,correct
+mhealth,accelerometer unit,gravity removed (high-pass),gravity removed (high-pass),m/s^2,,2.0318857243657114,abstain
+mhealth,accelerometer unit,rest periods removed,rest periods removed,m/s^2,m/s^2,9.838799603692777,correct
+mhealth,accelerometer unit,dynamic activities only,dynamic activities only,m/s^2,m/s^2,10.346864534020424,correct
+mhealth,accelerometer unit,wrong channel grouping,wrong channel grouping (gyroscope axis inside the accelerometer triad),m/s^2,m/s^2,8.691878542900085,correct
+mhealth,accelerometer unit,single activity,label: climbing stairs,m/s^2,m/s^2,9.84700186252594,correct
+mhealth,accelerometer unit,single activity,label: cycling,m/s^2,m/s^2,9.78900182723999,correct
+mhealth,accelerometer unit,single activity,label: frontal elevation of arms,m/s^2,m/s^2,9.779140558242798,correct
+mhealth,accelerometer unit,single activity,label: jogging,m/s^2,,14.06322241783142,abstain
+mhealth,accelerometer unit,single activity,label: jump front and back,m/s^2,m/s^2,12.495375432131954,correct
+mhealth,accelerometer unit,single activity,label: knees bending (crouching),m/s^2,m/s^2,9.205904071331023,correct
+mhealth,accelerometer unit,single activity,label: lying down,m/s^2,m/s^2,9.768767256736755,correct
+mhealth,accelerometer unit,single activity,label: running,m/s^2,,18.888411905169487,abstain
+mhealth,accelerometer unit,single activity,label: sitting and relaxing,m/s^2,m/s^2,9.781747999191285,correct
+mhealth,accelerometer unit,single activity,label: standing still,m/s^2,m/s^2,9.790699071884156,correct
+mhealth,accelerometer unit,single activity,label: waist bends forward,m/s^2,m/s^2,9.177304804325104,correct
+mhealth,accelerometer unit,single activity,label: walking,m/s^2,m/s^2,9.963417532444,correct
+uschad,accelerometer unit,native,native,g,g,1.007886003702879,correct
+uschad,accelerometer unit,converted to g,converted to g,g,g,1.007886003702879,correct
+uschad,accelerometer unit,converted to m/s^2,converted to m/s^2,m/s^2,m/s^2,9.887362023591995,correct
+uschad,accelerometer unit,converted to milli-g,converted to milli-g,milli-g,milli-g,1007.8860048675538,correct
+uschad,accelerometer unit,gravity removed (high-pass),gravity removed (high-pass),g,,0.14189452483451792,abstain
+uschad,accelerometer unit,rest periods removed,rest periods removed,g,g,1.0047073424966246,correct
+uschad,accelerometer unit,dynamic activities only,dynamic activities only,g,g,1.0135027934610843,correct
+uschad,accelerometer unit,wrong channel grouping,wrong channel grouping (gyroscope axis inside the accelerometer triad),g,m/s^2,6.396816228032112,false
+uschad,accelerometer unit,single activity,label: elevator down,g,g,1.0069800597429275,correct
+uschad,accelerometer unit,single activity,label: elevator up,g,g,1.0071535450220108,correct
+uschad,accelerometer unit,single activity,label: jumping up,g,g,1.0291792658955923,correct
+uschad,accelerometer unit,single activity,label: running forward,g,g,1.1330820849677274,correct
+uschad,accelerometer unit,single activity,label: sitting,g,g,1.0047862273454666,correct
+uschad,accelerometer unit,single activity,label: sleeping,g,g,1.0498935270309449,correct
+uschad,accelerometer unit,single activity,label: standing,g,g,0.9990615859627724,correct
+uschad,accelerometer unit,single activity,label: walking downstairs,g,g,0.9907175752851698,correct
+uschad,accelerometer unit,single activity,label: walking forward,g,g,1.012213180065155,correct
+uschad,accelerometer unit,single activity,label: walking left,g,g,1.0167851164937018,correct
+uschad,accelerometer unit,single activity,label: walking right,g,g,1.010652734041214,correct
+uschad,accelerometer unit,single activity,label: walking upstairs,g,g,0.9996196937561035,correct
+harth,accelerometer unit,native,native,g,g,1.000766915650595,correct
+harth,accelerometer unit,converted to g,converted to g,g,g,1.000766915650595,correct
+harth,accelerometer unit,converted to m/s^2,converted to m/s^2,m/s^2,m/s^2,9.817523860931397,correct
+harth,accelerometer unit,converted to milli-g,converted to milli-g,milli-g,milli-g,1000.7669033958798,correct
+harth,accelerometer unit,gravity removed (high-pass),gravity removed (high-pass),g,,0.10538231462026326,abstain
+harth,accelerometer unit,rest periods removed,rest periods removed,g,g,1.0008641982386852,correct
+harth,accelerometer unit,dynamic activities only,dynamic activities only,g,g,0.9991665926690285,correct
+harth,accelerometer unit,wrong channel grouping,wrong channel grouping (axis from another placement),g,g,1.3886625593358821,correct
+harth,accelerometer unit,single activity,label: ascending stairs,g,g,0.9819300021976233,correct
+harth,accelerometer unit,single activity,label: cycling (sit),g,g,1.038368453681469,correct
+harth,accelerometer unit,single activity,"label: cycling (sit, inactive)",g,g,1.007926900424887,correct
+harth,accelerometer unit,single activity,label: cycling (stand),g,g,1.0549873807084102,correct
+harth,accelerometer unit,single activity,"label: cycling (stand, inactive)",g,g,1.055942242940267,correct
+harth,accelerometer unit,single activity,label: descending stairs,g,g,0.9399013584761908,correct
+harth,accelerometer unit,single activity,label: lying,g,g,0.9996273270249367,correct
+harth,accelerometer unit,single activity,label: running,g,g,1.2275052297860385,correct
+harth,accelerometer unit,single activity,label: shuffling,g,g,1.0074746849862013,correct
+harth,accelerometer unit,single activity,label: sitting,g,g,1.001460217833519,correct
+harth,accelerometer unit,single activity,label: standing,g,g,1.003329486356062,correct
+harth,accelerometer unit,single activity,label: walking,g,g,1.0030055975821948,correct
+motionsense,accelerometer unit,native,native,g,g,1.0348033181412353,correct
+motionsense,accelerometer unit,converted to g,converted to g,g,g,1.0348033181412353,correct
+motionsense,accelerometer unit,converted to m/s^2,converted to m/s^2,m/s^2,m/s^2,10.151421077913707,correct
+motionsense,accelerometer unit,converted to milli-g,converted to milli-g,milli-g,milli-g,1034.8033229573568,correct
+motionsense,accelerometer unit,gravity removed (high-pass),gravity removed (high-pass),g,,0.3779628282599151,abstain
+motionsense,accelerometer unit,rest periods removed,rest periods removed,g,g,1.0111289608967367,correct
+motionsense,accelerometer unit,dynamic activities only,dynamic activities only,g,g,1.0647611427886619,correct
+motionsense,accelerometer unit,wrong channel grouping,wrong channel grouping (gyroscope axis inside the accelerometer triad),g,g,0.904131640711656,correct
+motionsense,accelerometer unit,single activity,label: jogging,g,g,1.2976901733078834,correct
+motionsense,accelerometer unit,single activity,label: sitting,g,g,1.0035105028748512,correct
+motionsense,accelerometer unit,single activity,label: standing,g,g,1.0054042932391165,correct
+motionsense,accelerometer unit,single activity,label: walking,g,g,1.0623760218918323,correct
+motionsense,accelerometer unit,single activity,label: walking downstairs,g,g,1.0465866540914233,correct
+motionsense,accelerometer unit,single activity,label: walking upstairs,g,g,1.0458169317245483,correct
+hapt,sampling rate,no timestamps in the files,native,50.0,,,abstain
+pamap2,sampling rate,native,native,100.0,[100.0],100.00000000009095,correct
+pamap2,sampling rate,jitter 20 %,jitter 20 %,100.0,[99.99],99.99470760083922,correct
+pamap2,sampling rate,10 % samples dropped,10 % samples dropped,100.0,[100.0],100.00000000009095,correct
+pamap2,sampling rate,5 % duplicated stamps,5 % duplicated stamps,100.0,[100.0],100.00000000009095,correct
+pamap2,sampling rate,stamps rounded to 10 ms,stamps rounded to 10 ms,100.0,[100.0],100.00000000009095,correct
+pamap2,sampling rate,half the sessions at half rate,half the sessions at half rate,100.0,"[50.0, 100.0]",50.000000000045475,correct
+wisdm19,sampling rate,native,native,20.0,"[19.86, 25.06, 49.65]",19.85939390495868,correct
+wisdm19,sampling rate,jitter 20 %,jitter 20 %,20.0,"[19.86, 24.45, 25.07, 49.61, 50.57]",19.903405782714138,correct
+wisdm19,sampling rate,10 % samples dropped,10 % samples dropped,20.0,"[19.86, 25.05, 49.65]",19.85939390495868,correct
+wisdm19,sampling rate,5 % duplicated stamps,5 % duplicated stamps,20.0,"[19.86, 25.06, 49.65]",19.85939390495868,correct
+wisdm19,sampling rate,stamps rounded to 10 ms,stamps rounded to 10 ms,20.0,"[20.0, 25.0, 50.0]",20.000000004656613,correct
+wisdm19,sampling rate,half the sessions at half rate,half the sessions at half rate,20.0,"[9.93, 12.53, 19.86, 25.06, 49.65]",19.859393893480256,false
+dsads,sampling rate,no timestamps in the files,native,25.0,,,abstain
+realdisp,sampling rate,native,native,50.0,[50.0],50.000000000045475,correct
+realdisp,sampling rate,jitter 20 %,jitter 20 %,50.0,[50.01],50.01189614372413,correct
+realdisp,sampling rate,10 % samples dropped,10 % samples dropped,50.0,[50.0],50.000000000045475,correct
+realdisp,sampling rate,5 % duplicated stamps,5 % duplicated stamps,50.0,[50.0],50.000000000045475,correct
+realdisp,sampling rate,stamps rounded to 10 ms,stamps rounded to 10 ms,50.0,[50.0],50.000000000045475,correct
+realdisp,sampling rate,half the sessions at half rate,half the sessions at half rate,50.0,"[25.0, 50.0]",49.99999999997442,correct
+mhealth,sampling rate,no timestamps in the files,native,50.0,,,abstain
+uschad,sampling rate,no timestamps in the files,native,100.0,,,abstain
+harth,sampling rate,native,native,50.0,"[50.0, 100.0]",100.00009536752259,false
+harth,sampling rate,jitter 20 %,jitter 20 %,50.0,"[50.0, 99.99]",99.51666599794936,false
+harth,sampling rate,10 % samples dropped,10 % samples dropped,50.0,"[50.0, 100.0]",100.00009536752259,false
+harth,sampling rate,5 % duplicated stamps,5 % duplicated stamps,50.0,"[50.0, 100.0]",100.00009536752259,false
+harth,sampling rate,stamps rounded to 10 ms,stamps rounded to 10 ms,50.0,"[50.0, 100.0]",100.00009536752259,false
+harth,sampling rate,half the sessions at half rate,half the sessions at half rate,50.0,"[25.0, 50.0, 100.0]",50.000047683761295,false
+motionsense,sampling rate,no timestamps in the files,native,50.0,,,abstain

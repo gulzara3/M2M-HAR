@@ -1,5 +1,11 @@
 # Results
 
+| Folder | Version | Content |
+|---|---|---|
+| `notebook_outputs/` | v1.0.0 | Raw outputs of the submitted run |
+| `paper_analysis/` | v1.0.0 | Statistics, tables and figures of the submitted manuscript |
+| `revision/` | v1.1.0 | Outputs of the revision experiments X1–X14 (see `revision/README.md`) |
+
 ## `notebook_outputs/`: raw outputs of the run reported in the paper
 
 | Path | Content |

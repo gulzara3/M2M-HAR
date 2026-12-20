@@ -1,0 +1,48 @@
+{
+  "sampling_rate_hz": null,
+  "n_participants": 9,
+  "devices": [
+    "colibri wireless imus",
+    "hr-monitor (bm-cs5sr)",
+    "viliv s5 umpc"
+  ],
+  "sensor_placements": [
+    "wrist",
+    "chest",
+    "ankle"
+  ],
+  "modalities": [
+    "accelerometer",
+    "gyroscope",
+    "heart rate"
+  ],
+  "accelerometer_unit": "m/s^2",
+  "gyroscope_unit": "rad/s",
+  "activities": [
+    "standing",
+    "walking",
+    "running",
+    "cycling",
+    "nordic walking",
+    "watching tv",
+    "computer work",
+    "car driving",
+    "ascending stairs",
+    "descending stairs",
+    "vacuum cleaning",
+    "ironing",
+    "folding laundry",
+    "house cleaning",
+    "playing soccer",
+    "rope jumping",
+    "other"
+  ],
+  "protocol_type": "experimental",
+  "setting": "laboratory",
+  "_raw": {
+    "acquisition": "```json\n{\n \"sampling_rate_hz\": null,\n \"n_participants\": 9,\n \"devices\": \"Colibri wireless IMUs, HR-monitor (BM-CS5SR), Viliv S5 UMPC\",\n \"modalities\": \"accelerometer, gyroscope, heart rate\"\n}\n```",
+    "placement_units": "```json\n{\n \"sensor_placements\": \"wrist, chest, ankle\",\n \"accelerometer_unit\": \"m/s^2\",\n \"gyroscope_unit\": \"rad/s\"\n}\n```",
+    "activities": "```json\n{\n \"activities\": \"standing, walking, running, cycling, Nordic walking, watching TV, computer work, car driving, ascending stairs, descending stairs, vacuum cleaning, ironing, folding laundry, house cleaning, playing soccer, rope jumping, other\"\n}\n```",
+    "protocol": "```json\n{\n \"protocol_type\": \"experimental\",\n \"setting\": \"laboratory\"\n}\n```"
+  }
+}

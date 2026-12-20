@@ -1,0 +1,201 @@
+policy,model,variant,reason,n
+physics,Llama-3.1-8B-Instruct,rerank,documentation-only field,27
+physics,Llama-3.1-8B-Instruct,rerank,heuristic conflict with stated value,1
+physics,Llama-3.1-8B-Instruct,rerank,heuristic gap fill,1
+physics,Llama-3.1-8B-Instruct,rerank,layout conflict with loader,9
+physics,Llama-3.1-8B-Instruct,rerank,signal field without evidence,5
+physics,Llama-3.1-8B-Instruct,retrieval,documentation-only field,27
+physics,Llama-3.1-8B-Instruct,retrieval,heuristic conflict with stated value,1
+physics,Llama-3.1-8B-Instruct,retrieval,heuristic gap fill,1
+physics,Llama-3.1-8B-Instruct,retrieval,layout conflict with loader,9
+physics,Llama-3.1-8B-Instruct,retrieval,signal field without evidence,5
+physics,Llama-3.1-8B-Instruct,zeroshot,documentation-only field,27
+physics,Llama-3.1-8B-Instruct,zeroshot,heuristic conflict with stated value,1
+physics,Llama-3.1-8B-Instruct,zeroshot,heuristic gap fill,1
+physics,Llama-3.1-8B-Instruct,zeroshot,layout conflict with loader,9
+physics,Llama-3.1-8B-Instruct,zeroshot,signal field without evidence,5
+physics,Llama-3.1-8B-Instruct,zeroshot1320,documentation-only field,27
+physics,Llama-3.1-8B-Instruct,zeroshot1320,heuristic conflict with stated value,1
+physics,Llama-3.1-8B-Instruct,zeroshot1320,heuristic gap fill,1
+physics,Llama-3.1-8B-Instruct,zeroshot1320,layout conflict with loader,8
+physics,Llama-3.1-8B-Instruct,zeroshot1320,signal field without evidence,5
+physics,Mistral-7B-Instruct-v0.3,rerank,documentation-only field,27
+physics,Mistral-7B-Instruct-v0.3,rerank,heuristic conflict with stated value,1
+physics,Mistral-7B-Instruct-v0.3,rerank,heuristic gap fill,1
+physics,Mistral-7B-Instruct-v0.3,rerank,layout conflict with loader,7
+physics,Mistral-7B-Instruct-v0.3,rerank,signal field without evidence,5
+physics,Mistral-7B-Instruct-v0.3,retrieval,documentation-only field,27
+physics,Mistral-7B-Instruct-v0.3,retrieval,heuristic conflict with stated value,1
+physics,Mistral-7B-Instruct-v0.3,retrieval,heuristic gap fill,1
+physics,Mistral-7B-Instruct-v0.3,retrieval,layout conflict with loader,6
+physics,Mistral-7B-Instruct-v0.3,retrieval,signal field without evidence,5
+physics,Mistral-7B-Instruct-v0.3,zeroshot,documentation-only field,27
+physics,Mistral-7B-Instruct-v0.3,zeroshot,heuristic conflict with stated value,1
+physics,Mistral-7B-Instruct-v0.3,zeroshot,heuristic gap fill,1
+physics,Mistral-7B-Instruct-v0.3,zeroshot,layout conflict with loader,6
+physics,Mistral-7B-Instruct-v0.3,zeroshot,signal field without evidence,5
+physics,Mistral-7B-Instruct-v0.3,zeroshot1320,documentation-only field,27
+physics,Mistral-7B-Instruct-v0.3,zeroshot1320,heuristic conflict with stated value,1
+physics,Mistral-7B-Instruct-v0.3,zeroshot1320,heuristic gap fill,1
+physics,Mistral-7B-Instruct-v0.3,zeroshot1320,layout conflict with loader,6
+physics,Mistral-7B-Instruct-v0.3,zeroshot1320,signal field without evidence,5
+physics,Qwen2.5-14B-Instruct,rerank,documentation-only field,27
+physics,Qwen2.5-14B-Instruct,rerank,heuristic conflict with stated value,1
+physics,Qwen2.5-14B-Instruct,rerank,layout conflict with loader,5
+physics,Qwen2.5-14B-Instruct,rerank,signal field without evidence,5
+physics,Qwen2.5-14B-Instruct,retrieval,documentation-only field,27
+physics,Qwen2.5-14B-Instruct,retrieval,heuristic conflict with stated value,1
+physics,Qwen2.5-14B-Instruct,retrieval,layout conflict with loader,5
+physics,Qwen2.5-14B-Instruct,retrieval,signal field without evidence,5
+physics,Qwen2.5-14B-Instruct,zeroshot,documentation-only field,27
+physics,Qwen2.5-14B-Instruct,zeroshot,heuristic conflict with stated value,1
+physics,Qwen2.5-14B-Instruct,zeroshot,layout conflict with loader,5
+physics,Qwen2.5-14B-Instruct,zeroshot,signal field without evidence,5
+physics,Qwen2.5-14B-Instruct,zeroshot1320,documentation-only field,27
+physics,Qwen2.5-14B-Instruct,zeroshot1320,heuristic conflict with stated value,1
+physics,Qwen2.5-14B-Instruct,zeroshot1320,layout conflict with loader,5
+physics,Qwen2.5-14B-Instruct,zeroshot1320,signal field without evidence,5
+physics,Qwen2.5-7B-Instruct,rerank,documentation-only field,27
+physics,Qwen2.5-7B-Instruct,rerank,heuristic conflict with stated value,1
+physics,Qwen2.5-7B-Instruct,rerank,layout conflict with loader,7
+physics,Qwen2.5-7B-Instruct,rerank,signal field without evidence,5
+physics,Qwen2.5-7B-Instruct,retrieval,documentation-only field,27
+physics,Qwen2.5-7B-Instruct,retrieval,heuristic conflict with stated value,1
+physics,Qwen2.5-7B-Instruct,retrieval,layout conflict with loader,9
+physics,Qwen2.5-7B-Instruct,retrieval,signal field without evidence,5
+physics,Qwen2.5-7B-Instruct,zeroshot,documentation-only field,27
+physics,Qwen2.5-7B-Instruct,zeroshot,heuristic conflict with stated value,1
+physics,Qwen2.5-7B-Instruct,zeroshot,layout conflict with loader,8
+physics,Qwen2.5-7B-Instruct,zeroshot,signal field without evidence,5
+physics,Qwen2.5-7B-Instruct,zeroshot1320,documentation-only field,27
+physics,Qwen2.5-7B-Instruct,zeroshot1320,heuristic conflict with stated value,1
+physics,Qwen2.5-7B-Instruct,zeroshot1320,layout conflict with loader,8
+physics,Qwen2.5-7B-Instruct,zeroshot1320,signal field without evidence,5
+physics,gemma-2-9b-it,rerank,documentation-only field,27
+physics,gemma-2-9b-it,rerank,heuristic conflict with stated value,1
+physics,gemma-2-9b-it,rerank,heuristic gap fill,1
+physics,gemma-2-9b-it,rerank,layout conflict with loader,7
+physics,gemma-2-9b-it,rerank,signal field without evidence,5
+physics,gemma-2-9b-it,retrieval,documentation-only field,27
+physics,gemma-2-9b-it,retrieval,heuristic conflict with stated value,1
+physics,gemma-2-9b-it,retrieval,heuristic gap fill,1
+physics,gemma-2-9b-it,retrieval,layout conflict with loader,7
+physics,gemma-2-9b-it,retrieval,signal field without evidence,5
+physics,gemma-2-9b-it,zeroshot,documentation-only field,27
+physics,gemma-2-9b-it,zeroshot,heuristic conflict with stated value,1
+physics,gemma-2-9b-it,zeroshot,heuristic gap fill,1
+physics,gemma-2-9b-it,zeroshot,layout conflict with loader,10
+physics,gemma-2-9b-it,zeroshot,signal field without evidence,5
+physics,gemma-2-9b-it,zeroshot1320,documentation-only field,27
+physics,gemma-2-9b-it,zeroshot1320,heuristic conflict with stated value,1
+physics,gemma-2-9b-it,zeroshot1320,heuristic gap fill,1
+physics,gemma-2-9b-it,zeroshot1320,layout conflict with loader,8
+physics,gemma-2-9b-it,zeroshot1320,signal field without evidence,5
+physics,regex-parser,fulldoc,documentation-only field,27
+physics,regex-parser,fulldoc,heuristic conflict with stated value,1
+physics,regex-parser,fulldoc,layout conflict with loader,7
+physics,regex-parser,fulldoc,signal field without evidence,5
+review,Llama-3.1-8B-Instruct,rerank,documentation-only field,27
+review,Llama-3.1-8B-Instruct,rerank,heuristic conflict with stated value,1
+review,Llama-3.1-8B-Instruct,rerank,heuristic gap fill,2
+review,Llama-3.1-8B-Instruct,rerank,layout conflict with loader,9
+review,Llama-3.1-8B-Instruct,rerank,signal field without evidence,5
+review,Llama-3.1-8B-Instruct,retrieval,documentation-only field,27
+review,Llama-3.1-8B-Instruct,retrieval,heuristic conflict with stated value,1
+review,Llama-3.1-8B-Instruct,retrieval,heuristic gap fill,4
+review,Llama-3.1-8B-Instruct,retrieval,layout conflict with loader,9
+review,Llama-3.1-8B-Instruct,retrieval,signal field without evidence,5
+review,Llama-3.1-8B-Instruct,zeroshot,documentation-only field,27
+review,Llama-3.1-8B-Instruct,zeroshot,heuristic conflict with stated value,1
+review,Llama-3.1-8B-Instruct,zeroshot,heuristic gap fill,4
+review,Llama-3.1-8B-Instruct,zeroshot,layout conflict with loader,9
+review,Llama-3.1-8B-Instruct,zeroshot,signal field without evidence,5
+review,Llama-3.1-8B-Instruct,zeroshot1320,documentation-only field,27
+review,Llama-3.1-8B-Instruct,zeroshot1320,heuristic conflict with stated value,1
+review,Llama-3.1-8B-Instruct,zeroshot1320,heuristic gap fill,4
+review,Llama-3.1-8B-Instruct,zeroshot1320,layout conflict with loader,8
+review,Llama-3.1-8B-Instruct,zeroshot1320,signal field without evidence,5
+review,Mistral-7B-Instruct-v0.3,rerank,documentation-only field,27
+review,Mistral-7B-Instruct-v0.3,rerank,heuristic conflict with stated value,1
+review,Mistral-7B-Instruct-v0.3,rerank,heuristic gap fill,2
+review,Mistral-7B-Instruct-v0.3,rerank,layout conflict with loader,7
+review,Mistral-7B-Instruct-v0.3,rerank,signal field without evidence,5
+review,Mistral-7B-Instruct-v0.3,retrieval,documentation-only field,27
+review,Mistral-7B-Instruct-v0.3,retrieval,heuristic conflict with stated value,1
+review,Mistral-7B-Instruct-v0.3,retrieval,heuristic gap fill,3
+review,Mistral-7B-Instruct-v0.3,retrieval,layout conflict with loader,6
+review,Mistral-7B-Instruct-v0.3,retrieval,signal field without evidence,5
+review,Mistral-7B-Instruct-v0.3,zeroshot,documentation-only field,27
+review,Mistral-7B-Instruct-v0.3,zeroshot,heuristic conflict with stated value,1
+review,Mistral-7B-Instruct-v0.3,zeroshot,heuristic gap fill,3
+review,Mistral-7B-Instruct-v0.3,zeroshot,layout conflict with loader,6
+review,Mistral-7B-Instruct-v0.3,zeroshot,signal field without evidence,5
+review,Mistral-7B-Instruct-v0.3,zeroshot1320,documentation-only field,27
+review,Mistral-7B-Instruct-v0.3,zeroshot1320,heuristic conflict with stated value,1
+review,Mistral-7B-Instruct-v0.3,zeroshot1320,heuristic gap fill,2
+review,Mistral-7B-Instruct-v0.3,zeroshot1320,layout conflict with loader,6
+review,Mistral-7B-Instruct-v0.3,zeroshot1320,signal field without evidence,5
+review,Qwen2.5-14B-Instruct,rerank,documentation-only field,27
+review,Qwen2.5-14B-Instruct,rerank,heuristic conflict with stated value,1
+review,Qwen2.5-14B-Instruct,rerank,layout conflict with loader,5
+review,Qwen2.5-14B-Instruct,rerank,signal field without evidence,5
+review,Qwen2.5-14B-Instruct,retrieval,documentation-only field,27
+review,Qwen2.5-14B-Instruct,retrieval,heuristic conflict with stated value,1
+review,Qwen2.5-14B-Instruct,retrieval,heuristic gap fill,1
+review,Qwen2.5-14B-Instruct,retrieval,layout conflict with loader,5
+review,Qwen2.5-14B-Instruct,retrieval,signal field without evidence,5
+review,Qwen2.5-14B-Instruct,zeroshot,documentation-only field,27
+review,Qwen2.5-14B-Instruct,zeroshot,heuristic conflict with stated value,1
+review,Qwen2.5-14B-Instruct,zeroshot,heuristic gap fill,1
+review,Qwen2.5-14B-Instruct,zeroshot,layout conflict with loader,5
+review,Qwen2.5-14B-Instruct,zeroshot,signal field without evidence,5
+review,Qwen2.5-14B-Instruct,zeroshot1320,documentation-only field,27
+review,Qwen2.5-14B-Instruct,zeroshot1320,heuristic conflict with stated value,1
+review,Qwen2.5-14B-Instruct,zeroshot1320,heuristic gap fill,1
+review,Qwen2.5-14B-Instruct,zeroshot1320,layout conflict with loader,5
+review,Qwen2.5-14B-Instruct,zeroshot1320,signal field without evidence,5
+review,Qwen2.5-7B-Instruct,rerank,documentation-only field,27
+review,Qwen2.5-7B-Instruct,rerank,heuristic conflict with stated value,1
+review,Qwen2.5-7B-Instruct,rerank,heuristic gap fill,3
+review,Qwen2.5-7B-Instruct,rerank,layout conflict with loader,7
+review,Qwen2.5-7B-Instruct,rerank,signal field without evidence,5
+review,Qwen2.5-7B-Instruct,retrieval,documentation-only field,27
+review,Qwen2.5-7B-Instruct,retrieval,heuristic conflict with stated value,1
+review,Qwen2.5-7B-Instruct,retrieval,heuristic gap fill,2
+review,Qwen2.5-7B-Instruct,retrieval,layout conflict with loader,9
+review,Qwen2.5-7B-Instruct,retrieval,signal field without evidence,5
+review,Qwen2.5-7B-Instruct,zeroshot,documentation-only field,27
+review,Qwen2.5-7B-Instruct,zeroshot,heuristic conflict with stated value,1
+review,Qwen2.5-7B-Instruct,zeroshot,heuristic gap fill,3
+review,Qwen2.5-7B-Instruct,zeroshot,layout conflict with loader,8
+review,Qwen2.5-7B-Instruct,zeroshot,signal field without evidence,5
+review,Qwen2.5-7B-Instruct,zeroshot1320,documentation-only field,27
+review,Qwen2.5-7B-Instruct,zeroshot1320,heuristic conflict with stated value,1
+review,Qwen2.5-7B-Instruct,zeroshot1320,heuristic gap fill,3
+review,Qwen2.5-7B-Instruct,zeroshot1320,layout conflict with loader,8
+review,Qwen2.5-7B-Instruct,zeroshot1320,signal field without evidence,5
+review,gemma-2-9b-it,rerank,documentation-only field,27
+review,gemma-2-9b-it,rerank,heuristic conflict with stated value,1
+review,gemma-2-9b-it,rerank,heuristic gap fill,2
+review,gemma-2-9b-it,rerank,layout conflict with loader,7
+review,gemma-2-9b-it,rerank,signal field without evidence,5
+review,gemma-2-9b-it,retrieval,documentation-only field,27
+review,gemma-2-9b-it,retrieval,heuristic conflict with stated value,1
+review,gemma-2-9b-it,retrieval,heuristic gap fill,2
+review,gemma-2-9b-it,retrieval,layout conflict with loader,7
+review,gemma-2-9b-it,retrieval,signal field without evidence,5
+review,gemma-2-9b-it,zeroshot,documentation-only field,27
+review,gemma-2-9b-it,zeroshot,heuristic conflict with stated value,1
+review,gemma-2-9b-it,zeroshot,heuristic gap fill,1
+review,gemma-2-9b-it,zeroshot,layout conflict with loader,10
+review,gemma-2-9b-it,zeroshot,signal field without evidence,5
+review,gemma-2-9b-it,zeroshot1320,documentation-only field,27
+review,gemma-2-9b-it,zeroshot1320,heuristic conflict with stated value,1
+review,gemma-2-9b-it,zeroshot1320,heuristic gap fill,2
+review,gemma-2-9b-it,zeroshot1320,layout conflict with loader,8
+review,gemma-2-9b-it,zeroshot1320,signal field without evidence,5
+review,regex-parser,fulldoc,documentation-only field,27
+review,regex-parser,fulldoc,heuristic conflict with stated value,1
+review,regex-parser,fulldoc,heuristic gap fill,3
+review,regex-parser,fulldoc,layout conflict with loader,7
+review,regex-parser,fulldoc,signal field without evidence,5

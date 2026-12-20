@@ -6,8 +6,8 @@ the accelerometer, one [N, k] array per session for the gyroscope channels, time
 """
 import numpy as np
 
-from m2m_tools.probes import (probe_accelerometer_unit, probe_gyroscope_unit, probe_sampling_rate,
-                              rate_from_timestamps, rate_is_consistent, reconcile)
+from m2m_tools.probes import (probe_accelerometer_unit, probe_gyroscope_unit, probe_gyroscope_unit_physics,
+                              probe_sampling_rate, rate_from_timestamps, rate_is_consistent, reconcile_policy)
 
 rng = np.random.default_rng(1)
 # --- synthetic "dataset": 8 sessions at 25 Hz, accelerometer in m/s^2, gyroscope in rad/s -------------------
@@ -26,12 +26,21 @@ documented = {"sampling_rate_hz": 50, "accelerometer_unit": "g", "gyroscope_unit
 rate_med, rate_set = probe_sampling_rate(rate_from_timestamps(s["t"]) for s in sessions)
 acc_unit, g_hat = probe_accelerometer_unit(s["acc"] for s in sessions)
 gyr_unit, p99 = probe_gyroscope_unit(s["gyr"] for s in sessions)
+# physics probe (v1.1.0): needs accelerometer and gyroscope of the same placement and the rate; abstains (None)
+# when the rotation of gravity and the angular rate do not agree, as for the random gyroscope signal here
+phys_unit, ratio, pairs, rho = probe_gyroscope_unit_physics((s["acc"], s["gyr"], 25.0) for s in sessions)
 
+# review policy (v1.1.0 default): physical evidence corrects the record; heuristic evidence goes to a person
+gyr_probe, gyr_evidence = (phys_unit, "physical") if phys_unit else (gyr_unit, "heuristic")
 rows = [
-    ("sampling_rate_hz", *reconcile(documented["sampling_rate_hz"], rate_med,
-                                    rate_is_consistent(documented["sampling_rate_hz"], rate_med, rate_set)), f"{rate_med:.1f} Hz"),
-    ("accelerometer_unit", *reconcile(documented["accelerometer_unit"], acc_unit, documented["accelerometer_unit"] == acc_unit), f"|a|rest = {g_hat:.2f}"),
-    ("gyroscope_unit", *reconcile(documented["gyroscope_unit"], gyr_unit, documented["gyroscope_unit"] == gyr_unit), f"p99 = {p99:.1f}"),
+    ("sampling_rate_hz", *reconcile_policy(documented["sampling_rate_hz"], rate_med,
+                                           rate_is_consistent(documented["sampling_rate_hz"], rate_med, rate_set)),
+     f"{rate_med:.1f} Hz"),
+    ("accelerometer_unit", *reconcile_policy(documented["accelerometer_unit"], acc_unit,
+                                             documented["accelerometer_unit"] == acc_unit), f"|a|rest = {g_hat:.2f}"),
+    ("gyroscope_unit", *reconcile_policy(documented["gyroscope_unit"], gyr_probe, documented["gyroscope_unit"] == gyr_probe,
+                                         evidence=gyr_evidence),
+     f"p99 = {p99:.1f}; physics probe: {phys_unit or 'abstained'}"),
 ]
 print(f"{'field':20s} {'verified value':16s} {'status':14s} evidence")
 for f, v, status, ev in rows:
