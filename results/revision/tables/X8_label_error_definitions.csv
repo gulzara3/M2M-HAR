@@ -1,0 +1,34 @@
+canonical,broad_category,nearest_other_class
+walking,walking,nordic walking
+running,running,jogging
+jogging,running,running
+sitting,sitting,sleeping
+standing,standing,sitting
+lying,lying,drinking
+ascending stairs,walking,descending stairs
+descending stairs,walking,ascending stairs
+cycling,cycling,jogging
+nordic walking,walking,walking
+jumping,jumping,rope jumping
+rope jumping,jumping,jumping
+vacuum cleaning,house cleaning,house cleaning
+ironing,house cleaning,folding laundry
+folding laundry,house cleaning,house cleaning
+house cleaning,house cleaning,vacuum cleaning
+computer work,sitting,writing/typing
+watching tv,sitting,drinking
+car driving,sitting,cycling
+playing sport,playing sport,running
+elevator,standing,descending stairs
+exercise (upper body),playing sport,exercise (lower body)
+exercise (lower body),playing sport,exercise (upper body)
+rowing,playing sport,cycling
+eating,eating,drinking
+drinking,eating,sleeping
+writing/typing,sitting,computer work
+brushing teeth,brushing teeth,vacuum cleaning
+clapping,clapping,drinking
+transition,transition,sleeping
+sleeping,lying,drinking
+shuffling,walking,rowing
+other,other,drinking

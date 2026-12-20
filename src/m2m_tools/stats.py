@@ -6,7 +6,7 @@ Holm correction, two one-sided tests (TOST) and paired effect size.
 """
 from __future__ import annotations
 
-from typing import Dict, Sequence, Tuple
+from typing import Optional, Dict, Sequence, Tuple
 
 import numpy as np
 from scipy import stats as _st
@@ -58,3 +58,30 @@ def paired_summary(d: Sequence[float]) -> Dict[str, float]:
     """Mean, bootstrap CI, permutation p and d_z of paired differences."""
     lo, hi = boot(d)
     return dict(mean=float(np.mean(d)), ci_lo=lo, ci_hi=hi, p=signflip(d), dz=cohens_dz(d), n=len(d))
+
+
+# --------------------------------------------------------------------------- dataset-level analysis (v1.1.0)
+def dataset_level(d: Sequence[float], margin: Optional[float] = None) -> Dict[str, float]:
+    """Summary of per-dataset (seed-averaged) differences, as used throughout the revised paper.
+
+    Returns the mean, number of positive datasets, leave-one-dataset-out (LODO) range of the mean, a
+    t-interval (df = n - 1), the exact sign-flip p-value (all 2**n sign patterns; minimum 2 / 2**n) and,
+    if ``margin`` is given, the TOST p-value for equivalence within +/- margin.
+    """
+    import itertools
+    from scipy import stats as _st
+    d = np.asarray(d, float)
+    n = len(d)
+    mu = float(d.mean())
+    se = float(d.std(ddof=1) / np.sqrt(n)) if n > 1 else float("nan")
+    tq = float(_st.t.ppf(0.975, n - 1)) if n > 1 else float("nan")
+    lodo = [float(np.delete(d, i).mean()) for i in range(n)] if n > 1 else [mu]
+    signs = np.array(list(itertools.product([1.0, -1.0], repeat=n)))
+    null = (signs * np.abs(d)).mean(1)
+    out = dict(n=n, mean=mu, n_positive=int((d > 0).sum()), lodo_min=min(lodo), lodo_max=max(lodo),
+               t_lo=mu - tq * se, t_hi=mu + tq * se, p_signflip=float(np.mean(np.abs(null) >= abs(mu) - 1e-12)))
+    if margin is not None and n > 1:
+        p_lower = 1 - _st.t.cdf((mu + margin) / se, n - 1)
+        p_upper = _st.t.cdf((mu - margin) / se, n - 1)
+        out.update(tost_p=float(max(p_lower, p_upper)), noninferiority_p=float(p_upper))
+    return out

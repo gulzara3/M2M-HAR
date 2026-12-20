@@ -1,0 +1,10 @@
+dataset,doc_words,sampling_rate_stated,accelerometer_unit_stated,gyroscope_unit_stated
+hapt,2481,True,True,True
+pamap2,3428,True,True,True
+wisdm19,1233,True,False,
+dsads,897,True,False,False
+realdisp,1157,False,False,False
+mhealth,1820,True,True,True
+uschad,313,True,True,True
+harth,629,True,True,
+motionsense,1922,True,False,False

@@ -1,0 +1,33 @@
+walking
+running
+jogging
+sitting
+standing
+lying
+ascending stairs
+descending stairs
+cycling
+nordic walking
+jumping
+rope jumping
+vacuum cleaning
+ironing
+folding laundry
+house cleaning
+computer work
+watching tv
+car driving
+playing sport
+elevator
+exercise (upper body)
+exercise (lower body)
+rowing
+eating
+drinking
+writing/typing
+brushing teeth
+clapping
+transition
+sleeping
+shuffling
+other

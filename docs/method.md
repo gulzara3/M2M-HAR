@@ -14,5 +14,17 @@
    - **E4** injects one defect type into the training metadata at 25/50/100 % severity: placement, axis, unit, rate or label. The cost is the accuracy lost relative to gold.
    - **E5** compares three label-alignment methods.
 
-All statistics use 12 paired (held-out dataset × seed) differences: bootstrap CI, sign-flip permutation test,
-Holm correction within each family, and TOST for equivalence.
+**Submitted analysis (v1.0.0).** 12 paired (held-out dataset × seed) differences: bootstrap CI, sign-flip
+permutation test, Holm correction within each family, and TOST for equivalence.
+
+**Revised analysis (v1.1.0).** The 12 pairs are not independent: the three seeds of one dataset share its data.
+The revision therefore treats the held-out dataset as the unit: seed-averaged per-dataset differences, the count
+of datasets with a positive effect, the leave-one-dataset-out range, a t-interval (df = n − 1) and an exact
+sign-flip test (with four datasets the smallest attainable p is 0.125, so these effects are exploratory). Every
+condition is scored on the same labelled 5-s intervals of the raw recordings (X1). The confirmatory comparison of
+verified and expert metadata (X14) uses nine outer folds, a TOST at ±3 points fixed in `results/revision/prereg.json`
+before any outer-fold run, and reports the t-interval and sign-flip test beside it. See `m2m_tools.stats.dataset_level`.
+
+**Reconciliation (v1.1.0).** The submitted rule overwrites every documented value that a probe contradicts. The
+revised default (`policy="review"`) overwrites only on physical evidence (gravity at rest, timestamps, the physics
+gyroscope probe) and routes heuristic disagreements to a person; heuristic gap fills are flagged.

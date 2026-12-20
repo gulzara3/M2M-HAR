@@ -1,0 +1,49 @@
+{
+  "sampling_rate_hz": 100,
+  "n_participants": 9,
+  "devices": [
+    "3 colibri wireless inertial measurement units (imu) and a hr-monitor"
+  ],
+  "sensor_placements": [
+    "waist",
+    "chest",
+    "dominant arm wrist",
+    "dominant side ankle"
+  ],
+  "modalities": [
+    "accelerometer",
+    "gyroscope",
+    "magnetometer",
+    "heart rate"
+  ],
+  "accelerometer_unit": "ms-2, scale: \u00b116g, resolution: 13-bit",
+  "gyroscope_unit": "rad/s",
+  "activities": [
+    "lying",
+    "sitting",
+    "standing",
+    "ironing",
+    "vacuuming",
+    "ascending stairs",
+    "descending stairs",
+    "normal walking",
+    "nordic walking",
+    "cycling",
+    "running",
+    "rope jumping",
+    "watching tv",
+    "computer work",
+    "car driving",
+    "folding laundry",
+    "house cleaning",
+    "playing soccer"
+  ],
+  "protocol_type": "one of 'experimental' (scripted activities), 'observational' (free-living), 'survey', or null.",
+  "setting": "one of 'laboratory', 'free-living', 'both', or null.",
+  "_raw": {
+    "acquisition": "{\n  \"sampling_rate_hz\": 100,\n  \"n_participants\": 9,\n  \"devices\": \"3 Colibri wireless inertial measurement units (IMU) and a HR-monitor\",\n  \"modalities\": \"accelerometer, gyroscope, magnetometer, heart rate\"\n}",
+    "placement_units": "{\n  \"sensor_placements\": \"waist, chest, dominant arm wrist, dominant side ankle\",\n  \"accelerometer_unit\": \"ms-2, scale: \u00b116g, resolution: 13-bit\",\n  \"gyroscope_unit\": \"rad/s\"\n}",
+    "activities": "{\n  \"activities\": \"lying, sitting, standing, ironing, vacuuming, ascending stairs, descending stairs, normal walking, Nordic walking, cycling, running, rope jumping, watching TV, computer work, car driving, folding laundry, house cleaning, playing soccer\"\n}",
+    "protocol": "{\n  \"protocol_type\": \"One of 'experimental' (scripted activities), 'observational' (free-living), 'survey', or null.\",\n  \"setting\": \"One of 'laboratory', 'free-living', 'both', or null.\"\n}"
+  }
+}

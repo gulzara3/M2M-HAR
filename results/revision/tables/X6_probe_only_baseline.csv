@@ -1,0 +1,5 @@
+field,cells,coverage,correct_when_defined,correct_counting_abstention_wrong
+accelerometer_unit,9,100.0,100.0,100.0
+gyroscope_unit (heuristic),7,100.0,85.71428571428571,85.71428571428571
+gyroscope_unit (physics),7,71.42857142857143,100.0,71.42857142857143
+sampling_rate_hz,9,44.44444444444444,100.0,44.44444444444444

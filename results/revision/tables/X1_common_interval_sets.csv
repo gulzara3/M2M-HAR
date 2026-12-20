@@ -1,0 +1,10 @@
+dataset,intervals,classes,subjects,sessions_with_intervals
+hapt,2630,11,30,896
+pamap2,3833,12,9,106
+wisdm19,19989,18,51,910
+dsads,9120,19,8,152
+realdisp,2570,33,17,540
+mhealth,1335,12,10,126
+uschad,5353,12,14,840
+harth,19995,12,22,2193
+motionsense,5462,6,24,360

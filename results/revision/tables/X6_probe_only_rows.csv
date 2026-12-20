@@ -1,0 +1,33 @@
+dataset,field,gold,probe,defined,correct,correct_vs_physics_reference
+hapt,sampling_rate_hz,50,,False,False,
+hapt,accelerometer_unit,g,g,True,True,
+hapt,gyroscope_unit (heuristic),rad/s,rad/s,True,True,True
+hapt,gyroscope_unit (physics),rad/s,rad/s,True,True,True
+pamap2,sampling_rate_hz,100,100.00000000009095,True,True,
+pamap2,accelerometer_unit,m/s^2,m/s^2,True,True,
+pamap2,gyroscope_unit (heuristic),rad/s,rad/s,True,True,True
+pamap2,gyroscope_unit (physics),rad/s,rad/s,True,True,True
+wisdm19,sampling_rate_hz,20,20.00501525827587,True,True,
+wisdm19,accelerometer_unit,m/s^2,m/s^2,True,True,
+dsads,sampling_rate_hz,25,,False,False,
+dsads,accelerometer_unit,m/s^2,m/s^2,True,True,
+dsads,gyroscope_unit (heuristic),rad/s,rad/s,True,True,True
+dsads,gyroscope_unit (physics),rad/s,rad/s,True,True,True
+realdisp,sampling_rate_hz,50,50.000000000045475,True,True,
+realdisp,accelerometer_unit,m/s^2,m/s^2,True,True,
+realdisp,gyroscope_unit (heuristic),rad/s,rad/s,True,True,True
+realdisp,gyroscope_unit (physics),rad/s,rad/s,True,True,True
+mhealth,sampling_rate_hz,50,,False,False,
+mhealth,accelerometer_unit,m/s^2,m/s^2,True,True,
+mhealth,gyroscope_unit (heuristic),deg/s,rad/s,True,False,False
+mhealth,gyroscope_unit (physics),deg/s,,False,False,
+uschad,sampling_rate_hz,100,,False,False,
+uschad,accelerometer_unit,g,g,True,True,
+uschad,gyroscope_unit (heuristic),deg/s,deg/s,True,True,True
+uschad,gyroscope_unit (physics),deg/s,,False,False,
+harth,sampling_rate_hz,50,50.000047683761295,True,True,
+harth,accelerometer_unit,g,g,True,True,
+motionsense,sampling_rate_hz,50,,False,False,
+motionsense,accelerometer_unit,g,g,True,True,
+motionsense,gyroscope_unit (heuristic),rad/s,rad/s,True,True,True
+motionsense,gyroscope_unit (physics),rad/s,rad/s,True,True,True
